@@ -1,3 +1,70 @@
 @import 'tailwindcss';
-@plugin '@tailwindcss/forms';
 @plugin '@tailwindcss/typography';
+@plugin '@tailwindcss/forms';
+
+@font-face {
+    font-family: 'Geist';
+    src: url('/assets/font/Geist-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Geist';
+    src: url('/assets/font/Geist-Bold.ttf') format('truetype');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'FigmaHand';
+    src: url('/assets/font/FigmaHand-Regular.ttf') format('truetype');
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Steve';
+    src: url('/assets/font/Steve.ttf') format('truetype');
+    font-style: normal;
+    font-display: swap;
+}
+
+
+@theme {
+    --font-geist: 'Geist', sans-serif;
+    --font-handwriting: 'FigmaHand', cursive;
+    --font-steve: 'Steve', sans-serif;
+
+    /* Custom text colors */
+    --color-text-primary: #080808;
+    --color-text-secondary: #4D4D4D;
+    --color-text-dark: #151719;
+
+    /* Orange/Yellow palette */
+    --color-orange-light: #ffb96e;
+    --color-orange-hover: #ffaa5e;
+    --color-orange-border: #e0883b;
+    --color-orange-primary: #ef8413;
+
+    /* Blue palette */
+    --color-blue-primary: #1529c2;
+    --color-blue-border: #848ed5;
+    --color-blue-dark: #3a1ac8;
+
+    /* Pink/Magenta palette */
+    --color-pink-primary: #ff46f6;
+    --color-pink-border: #e79ae2;
+    --color-pink-dark: #771252;
+    --color-cyan: #32bdc4;
+
+    /* Beige/Cream palette */
+    --color-beige-primary: #f7f1ed;
+    --color-beige-border: #eeebe9;
+}
+
+body {
+    font-family: var(--font-geist), sans-serif;
+}

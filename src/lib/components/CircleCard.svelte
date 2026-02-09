@@ -1,0 +1,50 @@
+<div class="relative w-[356px] h-[356px]">
+    <div class="absolute inset-0 flex items-center justify-center">
+        <div class="relative w-[317px] h-[317px] rounded-full overflow-hidden">
+            <div class="absolute inset-0 bg-[#ED8F3E]"></div>
+            <div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+                <div class="w-[542px] h-[659px] flex items-center justify-center" style="margin-left: -113px; margin-top: -171px;">
+                    <div style="transform: rotate(79.34deg); width: 587px; height: 440px;">
+                        <img src="/assets/texture_coarse.png" alt="" class="w-full h-full object-cover opacity-10" />
+                    </div>
+                </div>
+            </div>
+
+            <div class="absolute inset-0 flex items-center justify-center pointer-events-none mix-blend-soft-light">
+                <div class="w-[640px] h-[484px] flex items-center justify-center" style="margin-left: -161px; margin-top: -84px;">
+                    <div style="transform: rotate(169.66deg); width: 580px; height: 386px;">
+                        <img src="/assets/texture_light.png" alt="" class="w-full h-full object-cover opacity-20" />
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+        <div class="w-[317px] h-[317px] rounded-full relative overflow-hidden">
+            <div class="absolute -left-[7px] top-[92px] w-[216px] h-[216px]">
+                <div class="w-full h-full flex items-center justify-center" style="transform: rotate(24.8deg);">
+                    <div class="relative w-[163px] h-[163px] rounded-[5px] overflow-hidden">
+                        <img src="/assets/hampter.svg" alt="" class="absolute inset-0 max-w-none object-cover size-full rounded-[5px]" />
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="absolute left-[73px] top-[87px]" style="transform: rotate(6.32deg);">
+        <div class="relative top-0 left-0">
+            <div class="bg-orange-light border-2 border-black rounded-[4px] px-[10px] py-[10px] cursor-pointer hover:bg-orange-hover transition-colors">
+                <p class="font-handwriting text-[16px] text-text-dark leading-normal">FAQ</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="absolute left-[48px] top-[140px]" style="transform: rotate(11.79deg);">
+        <div class="relative top-0 left-0">
+            <div class="bg-orange-light border-2 border-black rounded-[4px] px-[10px] py-[10px] cursor-pointer hover:bg-orange-hover transition-colors">
+                <p class="font-handwriting text-[16px] text-text-dark leading-normal">Meme Gallery</p>
+            </div>
+        </div>
+    </div>
+</div>
