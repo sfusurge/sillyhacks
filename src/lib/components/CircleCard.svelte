@@ -9,7 +9,7 @@
             <div class="absolute inset-0 flex items-center justify-center pointer-events-none">
                 <div class="w-[542px] h-[659px] flex items-center justify-center" style="margin-left: -113px; margin-top: -171px;">
                     <div style="transform: rotate(79.34deg); width: 587px; height: 440px;">
-                        <img src="/assets/texture_coarse.png" alt="" class="w-full h-full object-cover opacity-10" />
+                        <img src="/assets/texture_coarse.png" alt="" class="w-full h-full object-cover opacity-40" />
                     </div>
                 </div>
             </div>
@@ -17,7 +17,7 @@
             <div class="absolute inset-0 flex items-center justify-center pointer-events-none mix-blend-soft-light">
                 <div class="w-[640px] h-[484px] flex items-center justify-center" style="margin-left: -161px; margin-top: -84px;">
                     <div style="transform: rotate(169.66deg); width: 580px; height: 386px;">
-                        <img src="/assets/texture_light.png" alt="" class="w-full h-full object-cover opacity-20" />
+                        <img src="/assets/texture_light.png" alt="" class="w-full h-full object-cover opacity-40" />
                     </div>
                 </div>
             </div>

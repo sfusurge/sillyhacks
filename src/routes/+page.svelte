@@ -19,19 +19,11 @@
 
     <Frame />
 
-    <div class="relative w-full min-h-screen py-20">
+    <div class="relative w-full min-h-screen flex items-center justify-center">
         <div class="absolute left-[1274px] top-[78px] w-[335px] h-[331px] mix-blend-color-dodge pointer-events-none opacity-40 z-0">
             <div class="w-full h-full flex items-center justify-center">
                 <div style="transform: rotate(-48.07deg);">
                     <img src="/assets/stormyblush.png" alt="" class="w-[210px] h-[262px] opacity-27 object-cover" />
-                </div>
-            </div>
-        </div>
-        
-        <div class="absolute left-[305px] top-[680px] w-[338px] h-[373px] mix-blend-color-dodge pointer-events-none opacity-20 z-0">
-            <div class="w-full h-full flex items-center justify-center">
-                <div style="transform: rotate(20.85deg);">
-                    <img src="/assets/stormymog.png" alt="" class="w-[245px] h-[306px] opacity-13 object-cover" />
                 </div>
             </div>
         </div>
@@ -63,6 +55,23 @@
         <div class="absolute left-[794px] top-[75px] w-[80px] h-[80px] z-10">
             <img src="/assets/starpin.svg" alt="" class="w-full h-full" />
         </div>
+
+        <div class="absolute left-[1066px] top-[625px] w-[291px] h-[343px] mix-blend-color-dodge pointer-events-none opacity-50 z-0">
+            <div class="w-full h-full flex items-center justify-center">
+                <div style="transform: rotate(8.64deg);">
+                    <img src="/assets/stormyweird.png" alt="" class="w-[248px] h-[309px] opacity-50 object-cover" />
+                </div>
+            </div>
+        </div>
+
+        <div class="absolute left-[305px] top-[680px] w-[338px] h-[373px] mix-blend-color-dodge pointer-events-none opacity-20 z-0">
+            <div class="w-full h-full flex items-center justify-center">
+                <div style="transform: rotate(20.85deg);">
+                    <img src="/assets/stormymog.png" alt="" class="w-[245px] h-[306px] opacity-13 object-cover" />
+                </div>
+            </div>
+        </div>
+
     </div>
 
 </div>

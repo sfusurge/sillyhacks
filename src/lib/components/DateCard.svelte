@@ -8,7 +8,7 @@
                 <img src="/assets/texture_coarse.png" alt="" class="w-[587px] h-[440px] max-w-none object-cover opacity-48" />
             </div>
         </div>
-        
+
         <div class="absolute -left-[56px] -top-[55px] w-[485px] h-[324px] pointer-events-none mix-blend-soft-light">
             <div class="w-full h-full flex items-center justify-center" style="transform: rotate(-179.89deg);">
                 <img src="/assets/texture_light.png" alt="" class="w-[484px] h-[323px] max-w-none object-cover opacity-61" />
@@ -20,7 +20,7 @@
                 APRIL 1st, 2026
             </p>
         </div>
-        
+
         <div class="absolute left-[169px] top-[80px] w-[200px] h-[135px] pointer-events-none">
             <div class="w-full h-full flex items-center justify-center" style="transform: rotate(-10.13deg);">
                 <div class="relative w-[185px] h-[104px] overflow-hidden">
@@ -29,7 +29,7 @@
             </div>
         </div>
 
-        <div class="absolute left-[150px] top-[-20px] z-10">
+        <div class="absolute left-[150px] top-[-20px] z-[999] pointer-events-none">
             <div class="w-[69px] h-[56px] flex items-center justify-center">
                 <div style="transform: rotate(-6.47deg);">
                     <img src="/assets/sparkyoval.svg" alt="" class="w-[64px] h-[49px]" />
