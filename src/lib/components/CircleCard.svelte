@@ -1,4 +1,8 @@
+<script>
+</script>
+
 <div class="relative w-[356px] h-[356px]">
+
     <div class="absolute inset-0 flex items-center justify-center">
         <div class="relative w-[317px] h-[317px] rounded-full overflow-hidden">
             <div class="absolute inset-0 bg-[#ED8F3E]"></div>

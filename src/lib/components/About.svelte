@@ -1,4 +1,39 @@
-<div class="rotate-[-2deg]">
+<script>
+</script>
+
+<div class="rotate-[-2deg] relative">
+    <div class="absolute z-10" style="left: 145px; top: -15px;">
+        <div class="w-[99px] h-[72px] flex items-center justify-center">
+            <div style="transform: rotate(-27.55deg);">
+                <img src="/assets/ribbon.svg" alt="" class="w-[95px] h-[32px]" />
+            </div>
+        </div>
+    </div>
+    
+    <div class="absolute z-10" style="left: 150px; top: 480px;">
+        <div class="w-[100px] h-[62px] flex items-center justify-center">
+            <div style="transform: rotate(19.66deg);">
+                <img src="/assets/ribbon.svg" alt="" class="w-[95px] h-[32px]" />
+            </div>
+        </div>
+    </div>
+
+    <div class="absolute left-[-40px] top-[399px] z-10">
+        <div class="w-[78px] h-[70px] flex items-center justify-center">
+            <div style="transform: rotate(22.96deg);">
+                <img src="/assets/sparkyoval.svg" alt="" class="w-[64px] h-[49px]" />
+            </div>
+        </div>
+    </div>
+
+    <div class="absolute left-[1066px] top-[625px] w-[291px] h-[343px] mix-blend-color-dodge pointer-events-none opacity-50 z-0">
+        <div class="w-full h-full flex items-center justify-center">
+            <div style="transform: rotate(8.64deg);">
+                <img src="/assets/stormyweird.png" alt="" class="w-[248px] h-[309px] opacity-50 object-cover" />
+            </div>
+        </div>
+    </div>
+
     <div class="relative w-[390px] h-[520px] bg-beige-primary border border-beige-border shadow-[3px_6px_8px_0px_rgba(0,0,0,0.8)] overflow-hidden">
         <!-- lighter overlay -->
         <div class="absolute -left-[26px] -top-[19px] w-[443px] h-[589px] pointer-events-none">
