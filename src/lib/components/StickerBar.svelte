@@ -11,11 +11,11 @@
 <style>
     #stickerBar{
         position:absolute; 
-        left: 35vw; 
+        left: auto; 
         bottom:50px; 
 
         display:flex;
-        width: 30vw;
+        width: auto;
         height: 75px; 
 
         background: #8B523C; 
