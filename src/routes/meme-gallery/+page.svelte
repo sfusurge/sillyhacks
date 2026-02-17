@@ -1,13 +1,13 @@
 <script>
   import Frame from '$lib/components/Frame.svelte';
+  import MemeCard from '$lib/components/MemeCard.svelte';
 </script>
 
 <div class="min-h-screen bg-cover bg-center bg-no-repeat relative overflow-hidden" style="background-image: url('/assets/bg.png');">
 
-
   <Frame />
 
-  <div class="relative w-full min-h-screen flex items-center justify-center pt-32">
+  <div class="relative w-full min-h-screen flex items-start justify-center pt-8">
     <div class="absolute left-[1066px] top-[625px] w-[291px] h-[343px] mix-blend-color-dodge pointer-events-none opacity-40 z-0">
       <div class="w-full h-full flex items-center justify-center">
         <div style="transform: rotate(8.64deg);">
@@ -26,17 +26,102 @@
 
     <div class="absolute left-[1274px] top-[78px] w-[335px] h-[331px] mix-blend-color-dodge pointer-events-none opacity-40 z-0">
       <div class="w-full h-full flex items-center justify-center">
-          <div style="transform: rotate(-48.07deg);">
-              <img src="/assets/stormyblush.png" alt="" class="w-[210px] h-[262px] opacity-27 object-cover" />
-          </div>
+        <div style="transform: rotate(-48.07deg);">
+          <img src="/assets/stormyblush.png" alt="" class="w-[210px] h-[262px] opacity-27 object-cover" />
+        </div>
       </div>
     </div>
 
-    
-  
+    <!-- Gallery -->
+    <div class="relative z-10 flex flex-col items-center gap-6">
+
+      <!-- Title -->
+      <div class="text-center">
+        <h1 class="gallery-title">Meme Gallery</h1>
+        <p class="gallery-subtitle">Click On One to Expand</p>
+      </div>
+
+      <!-- Row 1 -->
+      <div class="meme-row">
+        <MemeCard title="Thinking Monkey" description="This meme shows a monkey touching its chin as if thinking. 
+        It’s used to express confusion, suspicion, or trying to process something that doesn’t make sense. 
+        The humor comes from the exaggerated “thinking hard” expression." rotation={-6.32} />
+
+        <MemeCard title="Mspaint Stick Man" description="It shows the classic MS Paint character holding up a peace sign 
+        like posing for a photo. It’s usually used sarcastically in awkward or chaotic situations.
+        " rotation={-6.32} />
+
+        <MemeCard title="Roll Safe" description="This meme shows someone tapping their head as if they’ve 
+        had a genius idea. It’s used sarcastically to point out flawed or overly simple logic. 
+        The humor comes from pretending a bad idea is actually smart." rotation={-6.32} />
+
+        <MemeCard title="Surprised Pikachu" description="This meme shows Pikachu with a shocked expression. 
+        It’s used when someone reacts with surprise to something that was clearly predictable. 
+        The humor comes from pointing out the obvious outcome." rotation={-6.32} />
+
+        <MemeCard title="Why You Laughing" description="This meme highlights an awkward moment where something 
+        erious is met with laughter. The humor comes from the contrast, and it’s often used when someone 
+        is trying not to laugh and makes it hilarious face. " rotation={-6.32} />
+      </div>
+
+      <!-- Row 2 -->
+      <div class="meme-row">
+        <MemeCard title="Duck Knife" description="This meme shows a harmless looking duck holding a knife. 
+        The humor comes from the contrast between its cute appearance and the small but unexpected threat." rotation={-6.32} />
+
+        <MemeCard title="Cooked Dog" description="This meme shows a dog looking completely exhausted. 
+        It’s used to express feeling defeated or overwhelmed in a dramatic way." rotation={-6.32} />
+
+        <MemeCard title="Time Ticking" description="This meme shows someone pointing at a clock to signal urgency. 
+        It’s used when time is running out or when someone needs to hurry up. 
+        The humor comes from dramatically emphasizing the pressure of time." rotation={-6.32} />
+
+        <MemeCard title="Biting Laptop" description="This meme shows someone biting their laptop out of frustration. 
+        It’s used to express extreme stress or anger while working online. 
+        The humor comes from exaggerating tech frustration in a dramatic way." rotation={-6.32} />
+
+        <MemeCard title="A.I. Baby" description="This meme shows a baby trying not to laugh. 
+        It’s used when something is funny and you’re trying to hold back the laughter. 
+        The humor comes from the barely contained smile." rotation={-6.32} />
+      </div>
+
+    </div>
   </div>
 </div>
 
 <style>
-  .back-btn{display:inline-block;padding:0.5rem 1rem;background:rgba(255,255,255,0.12);color:white;text-decoration:none;border-radius:8px;border:1px solid rgba(255,255,255,0.2)}
+  @font-face {
+    font-family: 'FigmaHand';
+    src: url('/assets/font/Figma-Hand-Regular.ttf') format('truetype');
+  }
+
+  .back-btn {
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    background: rgba(255,255,255,0.12);
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    border: 1px solid rgba(255,255,255,0.2);
+  }
+
+  .gallery-title {
+    font-family: 'FigmaHand', cursive;
+    font-size: 1.75rem;
+    font-weight: normal;
+    color: #f0ece0;
+    text-shadow: 0 2px 8px rgba(0,0,0,0.5);
+    margin-bottom: 2px;
+  }
+
+  .gallery-subtitle {
+    color: rgba(240, 236, 224, 0.65);
+    font-size: 0.8rem;
+  }
+
+  .meme-row {
+    display: flex;
+    gap: 47px;
+    align-items: flex-start;
+  }
 </style>
