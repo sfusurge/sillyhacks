@@ -31,7 +31,7 @@
                     <div class="mt:20 md:mt-0 lg:mt-0">
                         <Workshops />
                     </div>
-                    <div class="mt-36 lg:ml-12 md:ml-6 ml-0 mb-10">
+                    <div class="mt-36 lg:ml-12 md:ml-6 ml-0 mb-6">
                         <DateCard />
                     </div>
                 </div>
