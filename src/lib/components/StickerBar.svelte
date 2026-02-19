@@ -1,5 +1,5 @@
 <script lang="ts">
-    var stickerBar = ["","","","","","","",""]
+    var stickerBar = ["","","","","","","","","",""]
 </script>
 
 <div id="stickerBar">
