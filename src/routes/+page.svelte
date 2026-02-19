@@ -6,7 +6,7 @@
     import CircleCard from "$lib/components/CircleCard.svelte";
 </script>
 
-<div class="min-h-[75vh] md:min-h-screen bg-cover bg-center bg-no-repeat relative overflow-hidden" style="background-image: url('/assets/bg.png');">
+<div class="min-h-screen bg-cover bg-center bg-no-repeat relative overflow-hidden" style="background-image: url('/assets/bg.png');">
     <div class="absolute top-6 left-8 w-60 h-auto z-20 flex flex-col items-start">
         <img src="/assets/sillyhacks_logo.svg" alt="SillyHacks logo" />
         <div class="flex flex-row gap-2">
@@ -21,7 +21,7 @@
 
     <div class="max-w-6xl mt-4 md:mt-28 relative z-10 ml-2 md:ml-8">
         <div class="transform origin-top md:origin-center scale-[0.8] md:scale-[0.85] lg:scale-[0.95] mt-46 md:mt-40 lg:mt-36">
-            <div class="w-full max-w-6xl grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 md:min-h-[420px] gap-8 lg:gap-x-70 md:gap-x-12 pl-3 md:pl-6 lg:pl-12">
+            <div class="w-full max-w-6xl grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 md:min-h-[460px] gap-8 lg:gap-x-70 md:gap-x-12 pl-3 md:pl-6 lg:pl-12">
 
                 <div class="w-full mb-36 md:mb-0 lg:mb-0">
                     <About />
@@ -31,7 +31,7 @@
                     <div class="mt:20 md:mt-0 lg:mt-0">
                         <Workshops />
                     </div>
-                    <div class="mt-36 lg:ml-12 md:ml-6 ml-0">
+                    <div class="mt-36 lg:ml-12 md:ml-6 ml-0 mb-10">
                         <DateCard />
                     </div>
                 </div>
