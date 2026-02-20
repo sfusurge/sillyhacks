@@ -46,9 +46,9 @@
 
     <div class="absolute left-[48px] top-[140px]" style="transform: rotate(11.79deg);">
         <div class="relative top-0 left-0">
-            <div class="bg-orange-light border-2 border-black rounded-[4px] px-[10px] py-[10px] cursor-pointer hover:bg-orange-hover transition-colors">
+            <a href="/meme-gallery" class="bg-orange-light border-2 border-black rounded-[4px] px-[10px] py-[10px] inline-block hover:bg-orange-hover transition-colors">
                 <p class="font-handwriting text-[16px] text-text-dark leading-normal">Meme Gallery</p>
-            </div>
+            </a>
         </div>
     </div>
 
