@@ -133,7 +133,7 @@
     gap: 47px;
     align-items: flex-start;
   }
-  /* absolute left-[60px] top-[60px] flex justify-center items-center */
+  
   #backNav{
     position: absolute;
     left: 60px;
