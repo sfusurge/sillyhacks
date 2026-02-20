@@ -32,6 +32,14 @@
       </div>
     </div>
 
+    <div id="backNav">
+      <a href="/" style="height: fit-content;">
+        <div>
+          <img src="/assets/back arrow.svg" style="width: 1vw;"/>
+        </div>
+      </a>
+    </div>
+
     <!-- Gallery -->
     <div class="relative z-10 flex flex-col items-center gap-6">
 
@@ -103,16 +111,6 @@
     src: url('/assets/font/Figma-Hand-Regular.ttf') format('truetype');
   }
 
-  .back-btn {
-    display: inline-block;
-    padding: 0.5rem 1rem;
-    background: rgba(255,255,255,0.12);
-    color: white;
-    text-decoration: none;
-    border-radius: 8px;
-    border: 1px solid rgba(255,255,255,0.2);
-  }
-
   .gallery-title {
     font-family: 'FigmaHand', cursive;
     font-size: 1.75rem;
@@ -131,5 +129,44 @@
     display: flex;
     gap: 47px;
     align-items: flex-start;
+  }
+  /* absolute left-[60px] top-[60px] flex justify-center items-center */
+  #backNav{
+    position: absolute;
+    left: 60px;
+    top: 60px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 3vw; 
+    height: 3vw; 
+    
+    border-radius: 5px;
+    border: #B5684E solid 1px;
+
+    background: #8D5239; 
+  }
+
+  #backNav div{
+    width: 2.25vw; 
+    height: 2.25vw; 
+
+    display: flex; 
+    align-items: center;
+    justify-content: center;
+    
+    border: black 2px solid; 
+    border-radius: 5px; 
+    
+    outline: white 1px solid; 
+    outline-offset: -1px; 
+    
+    background: #B5684E;
+  }
+
+  #backNav div:hover{
+    background: #8D5239 !important;
   }
 </style>
