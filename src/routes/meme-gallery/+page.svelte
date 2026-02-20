@@ -1,6 +1,7 @@
 <script>
   import Frame from '$lib/components/Frame.svelte';
   import MemeCard from '$lib/components/MemeCard.svelte';
+  import StickerBar from '$lib/components/StickerBar.svelte';
 </script>
 
 <div class="min-h-screen bg-cover bg-center bg-no-repeat relative overflow-hidden" style="background-image: url('/assets/bg.png');">
@@ -102,6 +103,8 @@
       </div>
 
     </div>
+
+    <StickerBar/>
   </div>
 </div>
 
