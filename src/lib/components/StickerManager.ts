@@ -40,3 +40,8 @@ export const stickers = [
         animated: "AI_baby.gif"
     }
 ];
+
+export var spraySticker = false;
+export var changeSprayState = (state: boolean) => {
+    spraySticker = state;
+}

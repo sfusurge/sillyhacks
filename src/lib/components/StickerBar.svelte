@@ -1,12 +1,27 @@
 <script lang="ts">
-    import { stickers } from "./StickerManager.ts";
+    import { stickers, spraySticker, changeSprayState } from "./StickerManager.ts";
+    var sprayState = $state(spraySticker);
+    const toggleSpray = (state: boolean) => {
+        changeSprayState(state);
+        sprayState = state;
+    }
 </script>
 
-<div id="stickerBar">
-    {#each stickers as s}
-        <div id="stickerSlot"></div>
-    {/each}
+<div id="stickerToggle">
+    <div on:click={() => {toggleSpray(false)}}>
+        <img src="/assets/pointer.svg" style="width: 1vw;"/>
+    </div>
+    <div on:click={() => {toggleSpray(true)}}>
+        <img src="/assets/spraycan.svg" style="width: 0.75vw;"/>
+    </div>
 </div>
+{#if sprayState}
+    <div id="stickerBar">
+        {#each stickers as s}
+            <div id="stickerSlot"></div>
+        {/each}
+    </div>
+{/if}
 
 <style>
     #stickerBar{
@@ -31,5 +46,45 @@
         background: white; 
         border-radius: 10px; 
         border: white solid 4px;
+    }
+
+    #stickerToggle{
+        position: absolute;
+        right: 60px;
+        top: 60px;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 0.375vw;
+
+        width: 5.625vw; 
+        height: 3vw; 
+        
+        border-radius: 5px;
+        border: #B5684E solid 1px;
+
+        background: #8D5239; 
+    }
+
+    #stickerToggle div{
+        width: 2.25vw; 
+        height: 2.25vw; 
+
+        display: flex; 
+        align-items: center;
+        justify-content: center;
+        
+        border: black 2px solid; 
+        border-radius: 5px; 
+        
+        outline: white 1px solid; 
+        outline-offset: -1px; 
+        
+        background: #B5684E;
+    }
+
+    #stickerToggle div:hover{
+        background: #8D5239 !important;
     }
 </style>
