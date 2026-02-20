@@ -46,51 +46,51 @@
         <MemeCard title="Thinking Monkey" description="This meme shows a monkey touching its chin as if thinking. 
         It’s used to express confusion, suspicion, or trying to process something that doesn’t make sense. 
         The humor comes from the exaggerated “thinking hard” expression." 
-        thumbnail="/assets/Mnkey_Think.png" thumbnailGif="/assets/Monkey_think.gif" rotation={-6.32} />
+        thumbnail="/assets/Mnkey_Think.png" thumbnailGif="/assets/Monkey_think.gif" reference={"https://tr.rbxcdn.com/180DAY-9b442dba882d0e6da150f1f40faab709/420/420/FaceAccessory/Webp/noFilter"} rotation={-6.32} />
 
         <MemeCard title="Mspaint Stick Man" description="It shows the classic MS Paint character holding up a peace sign 
         like posing for a photo. It’s usually used sarcastically in awkward or chaotic situations.
-        " thumbnail="/assets/Peace_Teeheeheeheeehee.png" thumbnailGif="/assets/Peace_sign.gif" rotation={-6.32} />
+        " thumbnail="/assets/Peace_Teeheeheeheeehee.png" thumbnailGif="/assets/Peace_sign.gif" reference={"https://i.pinimg.com/1200x/72/e3/d6/72e3d6f08b4db664acdb4be7194418a8.jpg"} rotation={-6.32} />
 
         <MemeCard title="Roll Safe" description="This meme shows someone tapping their head as if they’ve 
         had a genius idea. It’s used sarcastically to point out flawed or overly simple logic. 
         The humor comes from pretending a bad idea is actually smart." thumbnail="/assets/Thinker.png" 
-        thumbnailGif="/assets/Thinker.gif" rotation={-6.32} />
+        thumbnailGif="/assets/Thinker.gif" reference={"https://pyxis.nymag.com/v1/imgs/d6a/dc7/4a5001b7beea096457f480c8808572428b-09-roll-safe.rsquare.w400.jpg"} rotation={-6.32} />
 
         <MemeCard title="Surprised Pikachu" description="This meme shows Pikachu with a shocked expression. 
         It’s used when someone reacts with surprise to something that was clearly predictable. 
         The humor comes from pointing out the obvious outcome." thumbnail="/assets/Shocked_Sparkachu.png" 
-        thumbnailGif="/assets/Surprised_Pika.gif" rotation={-6.32} />
+        thumbnailGif="/assets/Surprised_Pika.gif" reference={"https://en.meming.world/images/en/6/6e/Surprised_Pikachu.jpg"} rotation={-6.32}/>
 
         <MemeCard title="Why You Laughing" description="This meme highlights an awkward moment where something 
-        erious is met with laughter. The humor comes from the contrast, and it’s often used when someone 
+        serious is met with laughter. The humor comes from the contrast, and it’s often used when someone 
         is trying not to laugh and makes it hilarious face. " thumbnail="/assets/Speed.png" 
-        thumbnailGif="/assets/Please_speed.gif" rotation={-6.32} />
+        thumbnailGif="/assets/Please_speed.gif" reference={'https://media.tenor.com/A13EUCXasVQAAAAe/ishowspeed-speed-trying-to-not-laugh.png'} rotation={-6.32} />
       </div>
 
       <!-- Row 2 -->
       <div class="meme-row">
         <MemeCard title="Duck Knife" description="This meme shows a harmless looking duck holding a knife. 
         The humor comes from the contrast between its cute appearance and the small but unexpected threat." 
-        thumbnail="/assets/Scummyduckknife.png" thumbnailGif="/assets/Duck_knife.gif" rotation={-6.32} />
+        thumbnail="/assets/Scummyduckknife.png" thumbnailGif="/assets/Duck_knife.gif" reference={"https://i.etsystatic.com/25077242/r/il/269a04/4087479005/il_570xN.4087479005_m86u.jpg"} rotation={-6.32} />
 
         <MemeCard title="Cooked Dog" description="This meme shows a dog looking completely exhausted. 
         It’s used to express feeling defeated or overwhelmed in a dramatic way." thumbnail="/assets/Cooked sparky.png" thumbnailGif="/assets/Cooked.gif" 
-        rotation={-6.32} />
+        reference={"https://preview.redd.it/cooked-dog-v0-m3p4oeuhyjhf1.jpg?width=640&crop=smart&auto=webp&s=5c3d52b7ca81e218f8182d6f9fce0a73a8274b11"} rotation={-6.32} />
 
         <MemeCard title="Time Ticking" description="This meme shows someone pointing at a clock to signal urgency. 
         It’s used when time is running out or when someone needs to hurry up. 
         The humor comes from dramatically emphasizing the pressure of time." 
-        thumbnail="/assets/Stormby rabbit tomer.png" thumbnailGif="/assets/Time_rabbit.gif" rotation={-6.32} />
+        thumbnail="/assets/Stormby rabbit tomer.png" thumbnailGif="/assets/Time_rabbit.gif" reference={"https://media.tenor.com/c_xe3Yu68MMAAAAM/%D0%B7%D0%B0%D1%8F%D1%86-%D1%87%D0%B0%D1%81%D1%8B.gif"} rotation={-6.32} />
 
         <MemeCard title="Biting Laptop" description="This meme shows someone biting their laptop out of frustration. 
         It’s used to express extreme stress or anger while working online. 
         The humor comes from exaggerating tech frustration in a dramatic way." 
-        thumbnail="/assets/Laptop biter.png" thumbnailGif="/assets/Laptop_bite.gif" rotation={-6.32} />
+        thumbnail="/assets/Laptop biter.png" thumbnailGif="/assets/Laptop_bite.gif" reference={"https://external-preview.redd.it/Y3KlKO3xIK7o5gl74krOcazG-JuXtARgYM3bCLv9-To.jpg?auto=webp&s=f34e98b4c8247a4903eb795f81fc962002747bab"} rotation={-6.32} />
 
         <MemeCard title="A.I. Baby" description="This meme shows a baby trying not to laugh. 
         It’s used when something is funny and you’re trying to hold back the laughter. 
-        The humor comes from the barely contained smile." thumbnail="/assets/Baby.png" thumbnailGif="/assets/AI_baby.gif" rotation={-6.32} />
+        The humor comes from the barely contained smile." thumbnail="/assets/Baby.png" thumbnailGif="/assets/AI_baby.gif" reference={"https://media.tenor.com/_OFPuqj02HgAAAAe/baby-laugh-ai-baby.png"} rotation={-6.32} />
       </div>
 
     </div>
