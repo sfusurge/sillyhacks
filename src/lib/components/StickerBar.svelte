@@ -1,9 +1,9 @@
 <script lang="ts">
-    var stickerBar = ["","","","","","","","","",""]
+    import { stickers } from "./StickerManager.ts";
 </script>
 
 <div id="stickerBar">
-    {#each stickerBar as s}
+    {#each stickers as s}
         <div id="stickerSlot"></div>
     {/each}
 </div>
