@@ -188,7 +188,7 @@
   }
 
   .polaroid {
-    background: white; 
+    background: linear-gradient(135deg, #edeae0 0%, #dbd7cc 100%); 
     padding: 10px 10px 32px 10px;
     box-shadow: 0 4px 16px rgba(0,0,0,0.4);
     width: 260px; 
