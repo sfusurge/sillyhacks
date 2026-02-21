@@ -27,7 +27,7 @@
     <div id="stickerBar">
         {#each stickers as s, i}
             <div id="stickerSlot" class={i == selectedSticker ? "active" : ""} on:click={() => {chooseSticker(i)}}>
-                <img src={i == selectedSticker ? s.animated : s.static}/>
+                <img src={i == selectedSticker ? s.animated : s.static} style={s.size ? `min-width: ${s.size}px;`: ""}/>
             </div>
         {/each}
     </div>
@@ -68,11 +68,16 @@
         width: 55px; 
         height: 55px; 
 
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
         background: white; 
         border-radius: 5px; 
         border: black solid 2px;
         outline: white solid 2px;
         outline-offset: 1px;
+        overflow: hidden;
 
         cursor: pointer;
     }
