@@ -1,7 +1,11 @@
 <script lang="ts">
     import { stickers, spraySticker, changeSprayState, currentSticker, setSticker } from "./StickerManager.ts";
+    
     var sprayState = $state(spraySticker);
     var selectedSticker = $state(currentSticker);
+
+    var websiteElement: HTMLElement;
+    
     const toggleSpray = (state: boolean) => {
         changeSprayState(state);
         sprayState = state;
@@ -10,8 +14,25 @@
         setSticker(i);
         selectedSticker = i;
     }
+
+    const addSticker = (e:MouseEvent) => {
+        if(websiteElement && sprayState){
+            let sticker = document.createElement("img");
+            sticker.src = stickers[selectedSticker].animated;
+            sticker.style.position = "absolute";
+            sticker.style.left = `${e.layerX - 50}px`;
+            sticker.style.top = `${e.layerY - 50}px`;
+            sticker.style.height = `100px`;
+            sticker.style.width = `100px`;
+            websiteElement.appendChild(sticker);
+            setTimeout(() => {
+                websiteElement.removeChild(sticker);
+            }, 5000)
+        }
+    }
 </script>
 
+<div id="screen" on:click={addSticker} bind:this={websiteElement}></div>
 <div id="stickerToggle">
     <div on:click={() => {toggleSpray(false)}} class={sprayState ? "" : "active"}>
         <img src="/assets/pointer.svg" style="width: 25px;"/>
@@ -138,5 +159,12 @@
 
     #stickerToggle .active{
         background: #56FCF9 !important;
+    }
+
+    #screen{
+        height: 100%;
+        width: 100%;
+        position: absolute;
+        top: 0;
     }
 </style>
