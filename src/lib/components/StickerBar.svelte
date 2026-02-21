@@ -8,10 +8,10 @@
 </script>
 
 <div id="stickerToggle">
-    <div on:click={() => {toggleSpray(false)}}>
+    <div on:click={() => {toggleSpray(false)}} class={sprayState ? "" : "modeActive"}>
         <img src="/assets/pointer.svg" style="width: 1vw;"/>
     </div>
-    <div on:click={() => {toggleSpray(true)}}>
+    <div on:click={() => {toggleSpray(true)}} class={sprayState ? "modeActive" : ""}>
         <img src="/assets/spraycan.svg" style="width: 0.75vw;"/>
     </div>
 </div>
@@ -46,6 +46,8 @@
         background: white; 
         border-radius: 10px; 
         border: white solid 4px;
+
+        cursor: pointer;
     }
 
     #stickerToggle{
@@ -85,6 +87,11 @@
     }
 
     #stickerToggle div:hover{
+        background: #56FCF9 !important;
+        cursor: pointer;
+    }
+
+    .modeActive{
         background: #56FCF9 !important;
     }
 </style>
