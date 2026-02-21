@@ -171,5 +171,6 @@
 
   #backNav div:hover{
     background: #56FCF9 !important;
+    cursor: pointer;
   }
 </style>
