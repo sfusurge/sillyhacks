@@ -1,43 +1,43 @@
 export const stickers = [
     {
-        static: "Mnkey_Think.png",
-        animated: "Monkey_think.gif"
+        static: "/assets/Mnkey_Think.png",
+        animated: "/assets/Monkey_think.gif"
     },
     {
-        static: "Peace_Teeheeheeheeehee.png",
-        animated: "Peace_sign.gif"
+        static: "/assets/Peace_Teeheeheeheeehee.png",
+        animated: "/assets/Peace_sign.gif"
     },
     {
-        static: "Thinker.png",
-        animated: "Thinker.gif"
+        static: "/assets/Thinker.png",
+        animated: "/assets/Thinker.gif"
     },
     {
-        static: "Shocked_Sparkachu.png",
-        animated: "Surprised_Pika.gif"
+        static: "/assets/Shocked_Sparkachu.png",
+        animated: "/assets/Surprised_Pika.gif"
     },
     {
-        static: "Speed.png",
-        animated: "Please_speed.gif"
+        static: "/assets/Speed.png",
+        animated: "/assets/Please_speed.gif"
     },
     {
-        static: "Scummyduckknife.png",
-        animated: "Duck_knife.gif"
+        static: "/assets/Scummyduckknife.png",
+        animated: "/assets/Duck_knife.gif"
     },
     {
-        static: "Cooked sparky.png",
-        animated: "Cooked.gif"
+        static: "/assets/Cooked sparky.png",
+        animated: "/assets/Cooked.gif"
     },
     {
-        static: "Stormby rabbit tomer.png",
-        animated: "Time_rabbit.gif"
+        static: "/assets/Stormby rabbit tomer.png",
+        animated: "/assets/Time_rabbit.gif"
     },
     {
-        static: "Laptop biter.png",
-        animated: "Laptop_bite.gif"
+        static: "/assets/Laptop biter.png",
+        animated: "/assets/Laptop_bite.gif"
     },
     {
-        static: "Baby.png",
-        animated: "AI_baby.gif"
+        static: "/assets/Baby.png",
+        animated: "/assets/AI_baby.gif"
     }
 ];
 
