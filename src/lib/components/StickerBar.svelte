@@ -16,6 +16,9 @@
     </div>
 </div>
 {#if sprayState}
+    <div id="stickerInstructions">
+        <p>Click Anywhere to Add Spray</p>
+    </div>
     <div id="stickerBar">
         {#each stickers as s}
             <div id="stickerSlot"></div>
@@ -24,6 +27,21 @@
 {/if}
 
 <style>
+    #stickerInstructions{
+        position: absolute;
+        left: auto;
+        bottom: 140px;
+
+        width: fit-content;
+        height: fit-content;
+        padding: 5px 10px;
+
+        color: white;
+        background: #8B523C; 
+        border-radius: 5px;
+        border: #AE654F solid 2px;
+    }
+
     #stickerBar{
         position:absolute; 
         left: auto; 
