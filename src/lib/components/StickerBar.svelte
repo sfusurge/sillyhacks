@@ -14,10 +14,10 @@
 
 <div id="stickerToggle">
     <div on:click={() => {toggleSpray(false)}} class={sprayState ? "" : "active"}>
-        <img src="/assets/pointer.svg" style="width: 1vw;"/>
+        <img src="/assets/pointer.svg" style="width: 25px;"/>
     </div>
     <div on:click={() => {toggleSpray(true)}} class={sprayState ? "active" : ""}>
-        <img src="/assets/spraycan.svg" style="width: 0.75vw;"/>
+        <img src="/assets/spraycan.svg" style="width: 15px;"/>
     </div>
 </div>
 {#if sprayState}
@@ -90,10 +90,11 @@
         display: flex;
         align-items: center;
         justify-content: center;
-        gap: 0.375vw;
+        gap: 7px;
+        padding: 0 8px;
 
-        width: 5.625vw; 
-        height: 3vw; 
+        width: fit-content; 
+        height: 60px; 
         
         border-radius: 5px;
         border: #B5684E solid 1px;
@@ -102,8 +103,8 @@
     }
 
     #stickerToggle div{
-        width: 2.25vw; 
-        height: 2.25vw; 
+        width: 44px; 
+        height: 44px; 
 
         display: flex; 
         align-items: center;

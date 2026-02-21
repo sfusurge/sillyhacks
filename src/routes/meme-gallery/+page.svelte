@@ -36,7 +36,7 @@
     <div id="backNav">
       <a href="/" style="height: fit-content;">
         <div>
-          <img src="/assets/back arrow.svg" style="width: 1vw;"/>
+          <img src="/assets/back arrow.svg" style="width: 25px;"/>
         </div>
       </a>
     </div>
@@ -143,8 +143,9 @@
     align-items: center;
     justify-content: center;
 
-    width: 3vw; 
-    height: 3vw; 
+    width: fit-content; 
+    height: fit-content;
+    padding: 8px;
     
     border-radius: 5px;
     border: #B5684E solid 1px;
@@ -153,8 +154,8 @@
   }
 
   #backNav div{
-    width: 2.25vw; 
-    height: 2.25vw; 
+    width: 44px; 
+    height: 44px; 
 
     display: flex; 
     align-items: center;
