@@ -1,17 +1,22 @@
 <script lang="ts">
-    import { stickers, spraySticker, changeSprayState } from "./StickerManager.ts";
+    import { stickers, spraySticker, changeSprayState, currentSticker, setSticker } from "./StickerManager.ts";
     var sprayState = $state(spraySticker);
+    var selectedSticker = $state(currentSticker);
     const toggleSpray = (state: boolean) => {
         changeSprayState(state);
         sprayState = state;
     }
+    const chooseSticker = (i: number) => {
+        setSticker(i);
+        selectedSticker = i;
+    }
 </script>
 
 <div id="stickerToggle">
-    <div on:click={() => {toggleSpray(false)}} class={sprayState ? "" : "modeActive"}>
+    <div on:click={() => {toggleSpray(false)}} class={sprayState ? "" : "active"}>
         <img src="/assets/pointer.svg" style="width: 1vw;"/>
     </div>
-    <div on:click={() => {toggleSpray(true)}} class={sprayState ? "modeActive" : ""}>
+    <div on:click={() => {toggleSpray(true)}} class={sprayState ? "active" : ""}>
         <img src="/assets/spraycan.svg" style="width: 0.75vw;"/>
     </div>
 </div>
@@ -20,8 +25,10 @@
         <p>Click Anywhere to Add Spray</p>
     </div>
     <div id="stickerBar">
-        {#each stickers as s}
-            <div id="stickerSlot"></div>
+        {#each stickers as s, i}
+            <div id="stickerSlot" class={i == selectedSticker ? "active" : ""} on:click={() => {chooseSticker(i)}}>
+                <img src={i == selectedSticker ? s.animated : s.static}/>
+            </div>
         {/each}
     </div>
 {/if}
@@ -62,8 +69,10 @@
         height: 55px; 
 
         background: white; 
-        border-radius: 10px; 
-        border: white solid 4px;
+        border-radius: 5px; 
+        border: black solid 2px;
+        outline: white solid 2px;
+        outline-offset: 1px;
 
         cursor: pointer;
     }
@@ -109,7 +118,19 @@
         cursor: pointer;
     }
 
-    .modeActive{
+    #stickerSlot.active{
+        outline: #56FCF9 solid 3px;
+    }
+
+    #stickerSlot img{
+        opacity: 0.5;
+    }
+
+    #stickerSlot.active img{
+        opacity: 1;
+    }
+
+    #stickerToggle .active{
         background: #56FCF9 !important;
     }
 </style>

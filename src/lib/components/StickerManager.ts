@@ -45,3 +45,8 @@ export var spraySticker = false;
 export var changeSprayState = (state: boolean) => {
     spraySticker = state;
 }
+
+export var currentSticker = 0;
+export var setSticker = (i: number) => {
+    currentSticker = i;
+}
