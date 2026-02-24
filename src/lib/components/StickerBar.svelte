@@ -20,8 +20,8 @@
             let sticker = document.createElement("img");
             sticker.src = stickers[selectedSticker].animated;
             sticker.style.position = "absolute";
-            sticker.style.left = `${e.layerX - 50}px`;
-            sticker.style.top = `${e.layerY - 50}px`;
+            sticker.style.left = `${e.clientX - 50}px`;
+            sticker.style.top = `${e.clientY - 50}px`;
             sticker.style.height = `100px`;
             sticker.style.width = `100px`;
             websiteElement.appendChild(sticker);
