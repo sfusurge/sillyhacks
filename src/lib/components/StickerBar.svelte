@@ -26,13 +26,15 @@
             sticker.style.width = `100px`;
             websiteElement.appendChild(sticker);
             setTimeout(() => {
-                websiteElement.removeChild(sticker);
+                if(sticker){
+                    websiteElement.removeChild(sticker);
+                }
             }, 5000)
         }
     }
 </script>
 
-<div id="screen" on:click={addSticker} bind:this={websiteElement}></div>
+<div id="screen" on:click={addSticker} bind:this={websiteElement} class={`${sprayState ? "interactive" : ""}`}></div>
 <div id="stickerToggle">
     <div on:click={() => {toggleSpray(false)}} class={sprayState ? "" : "active"}>
         <img src="/assets/pointer.svg" style="width: 25px;"/>
@@ -42,7 +44,7 @@
     </div>
 </div>
 {#if sprayState}
-    <div id="stickerInstructions">
+    <div id="stickerInstructions" class="z-11">
         <p>Click Anywhere to Add Spray</p>
     </div>
     <div id="stickerBar">
@@ -82,6 +84,7 @@
         background: #8B523C; 
         border-radius: 10px;
         border: #AE654F solid 4px;
+        z-index: 12;
     }
 
     #stickerSlot{
@@ -121,6 +124,7 @@
         border: #B5684E solid 1px;
 
         background: #8D5239; 
+        z-index: 12;
     }
 
     #stickerToggle div{
@@ -138,6 +142,7 @@
         outline-offset: -1px; 
         
         background: #B5684E;
+        z-index: 11;
     }
 
     #stickerToggle div:hover{
@@ -166,5 +171,11 @@
         width: 100%;
         position: absolute;
         top: 0;
+        pointer-events: none;
+        z-index: 11;
+    }
+
+    .interactive{
+        pointer-events: all !important;
     }
 </style>
