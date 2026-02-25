@@ -1,0 +1,181 @@
+<script lang="ts">
+    import { stickers, spraySticker, changeSprayState, currentSticker, setSticker } from "./StickerManager.ts";
+    
+    var sprayState = $state(spraySticker);
+    var selectedSticker = $state(currentSticker);
+
+    var websiteElement: HTMLElement;
+    
+    const toggleSpray = (state: boolean) => {
+        changeSprayState(state);
+        sprayState = state;
+    }
+    const chooseSticker = (i: number) => {
+        setSticker(i);
+        selectedSticker = i;
+    }
+
+    const addSticker = (e:MouseEvent) => {
+        if(websiteElement && sprayState){
+            let sticker = document.createElement("img");
+            sticker.src = stickers[selectedSticker].animated;
+            sticker.style.position = "absolute";
+            sticker.style.left = `${e.clientX - 50}px`;
+            sticker.style.top = `${e.clientY - 50}px`;
+            sticker.style.height = `100px`;
+            sticker.style.width = `100px`;
+            websiteElement.appendChild(sticker);
+            setTimeout(() => {
+                if(sticker){
+                    websiteElement.removeChild(sticker);
+                }
+            }, 5000)
+        }
+    }
+</script>
+
+<div id="screen" on:click={addSticker} bind:this={websiteElement} class={`${sprayState ? "interactive" : ""}`}></div>
+<div id="stickerToggle">
+    <div on:click={() => {toggleSpray(false)}} class={sprayState ? "" : "active"}>
+        <img src="/assets/pointer.svg" style="width: 25px;"/>
+    </div>
+    <div on:click={() => {toggleSpray(true)}} class={sprayState ? "active" : ""}>
+        <img src="/assets/spraycan.svg" style="width: 15px;"/>
+    </div>
+</div>
+{#if sprayState}
+    <div id="stickerInstructions" class="z-11">
+        <p>Click Anywhere to Add Spray</p>
+    </div>
+    <div id="stickerBar">
+        {#each stickers as s, i}
+            <div id="stickerSlot" class={i == selectedSticker ? "active" : ""} on:click={() => {chooseSticker(i)}}>
+                <img src={i == selectedSticker ? s.animated : s.static} style={s.size ? `min-width: ${s.size}px;`: ""}/>
+            </div>
+        {/each}
+    </div>
+{/if}
+
+<style>
+    #stickerInstructions{
+        position: absolute;
+        left: auto;
+        bottom: 140px;
+
+        width: fit-content;
+        height: fit-content;
+        padding: 5px 10px;
+
+        color: white;
+        background: #8B523C; 
+        border-radius: 5px;
+        border: #AE654F solid 2px;
+    }
+
+    #stickerBar{
+        position:absolute; 
+        left: auto; 
+        bottom:50px; 
+
+        display:flex;
+        width: auto;
+        height: 75px; 
+
+        background: #8B523C; 
+        border-radius: 10px;
+        border: #AE654F solid 4px;
+        z-index: 12;
+    }
+
+    #stickerSlot{
+        margin: 7px;
+        width: 55px; 
+        height: 55px; 
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        background: white; 
+        border-radius: 5px; 
+        border: black solid 2px;
+        outline: white solid 2px;
+        outline-offset: 1px;
+        overflow: hidden;
+
+        cursor: pointer;
+    }
+
+    #stickerToggle{
+        position: absolute;
+        right: 60px;
+        top: 60px;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 7px;
+        padding: 0 8px;
+
+        width: fit-content; 
+        height: 60px; 
+        
+        border-radius: 5px;
+        border: #B5684E solid 1px;
+
+        background: #8D5239; 
+        z-index: 12;
+    }
+
+    #stickerToggle div{
+        width: 44px; 
+        height: 44px; 
+
+        display: flex; 
+        align-items: center;
+        justify-content: center;
+        
+        border: black 2px solid; 
+        border-radius: 5px; 
+        
+        outline: white 1px solid; 
+        outline-offset: -1px; 
+        
+        background: #B5684E;
+        z-index: 11;
+    }
+
+    #stickerToggle div:hover{
+        background: #56FCF9 !important;
+        cursor: pointer;
+    }
+
+    #stickerSlot.active{
+        outline: #56FCF9 solid 3px;
+    }
+
+    #stickerSlot img{
+        opacity: 0.5;
+    }
+
+    #stickerSlot.active img{
+        opacity: 1;
+    }
+
+    #stickerToggle .active{
+        background: #56FCF9 !important;
+    }
+
+    #screen{
+        height: 100%;
+        width: 100%;
+        position: absolute;
+        top: 0;
+        pointer-events: none;
+        z-index: 11;
+    }
+
+    .interactive{
+        pointer-events: all !important;
+    }
+</style>
