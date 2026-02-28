@@ -7,11 +7,11 @@
 </script>
 
 <div class="min-h-screen bg-cover bg-center bg-no-repeat relative overflow-hidden" style="background-image: url('/assets/bg.png');">
-    <div class="absolute top-6 left-8 w-60 h-auto z-20 flex flex-col items-start">
+    <div class="relative top-8 left-8 w-66 h-auto z-20 flex flex-col items-start">
         <img src="/assets/sillyhacks_logo.svg" alt="SillyHacks logo" />
         <div class="flex flex-row gap-2">
             <img src="/assets/surgelogo.svg" alt="SFU Surge logo" class="h-auto" />
-            <div class="text-white text-sm font-normal font-geist">
+            <div class="text-white text-sm font-normal font-geist text-nowrap">
                 SFU Surge
             </div>
         </div>
@@ -19,29 +19,27 @@
 
     <Frame />
 
-    <div class="max-w-6xl mt-4 md:mt-28 relative z-10 ml-2 md:ml-8">
-        <div class="transform origin-top md:origin-center scale-[0.8] md:scale-[0.85] lg:scale-[0.95] mt-46 md:mt-40 lg:mt-36">
-            <div class="w-full max-w-6xl grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 md:min-h-[460px] gap-8 lg:gap-x-70 md:gap-x-12 pl-3 md:pl-6 lg:pl-12">
-
-                <div class="w-full mb-36 md:mb-0 lg:mb-0">
+    <div class="max-w-6xl mt-4 md:mt-15 lg:mt-28 relative z-10 ml-2 md:ml-8 mr-15 md:mr-0 lg:mr-0 -mb-45 md:mb-0 lg:mb-0">
+        <div class="transform origin-top md:origin-center scale-[0.70] md:scale-[0.85] lg:scale-[0.95] mt-46 md:mt-0 lg:mt-32">
+            <div class="w-full max-w-6xl grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 md:min-h-[460px] gap-8 lg:gap-x-70 md:gap-x-12 pl-0 md:pl-6 lg:pl-12 lg:mb-8">
+                
+                <div class="w-full md:col-start-1 md:row-start-1 lg:col-auto lg:row-auto -mt-16 md:mt-0 lg:mt-0">
                     <About />
                 </div>
 
-                <div class="w-full flex flex-col justify-between">
-                    <div class="mt:20 md:mt-0 lg:mt-0">
-                        <Workshops />
-                    </div>
-                    <div class="mt-36 lg:ml-12 md:ml-6 ml-0 mb-6">
-                        <DateCard />
-                    </div>
+                <div class="w-full md:col-start-2 md:row-start-1 mt-36 lg:mt-0 md:mt-24 lg:col-auto lg:row-auto ">
+                    <Workshops />
                 </div>
 
-                <div class="w-full flex md:items-center md:justify-center mt-20 md:mt-0 lg:mt-0">
+                <div class="w-full md:col-start-1 md:row-start-2 lg:col-start-2 lg:row-start-2 mt-36 md:mt-4 lg:-mt-16">
+                    <DateCard />
+                </div>
+                
+                <div class="w-full flex justify-center md:col-start-2 md:row-start-2 lg:col-start-3 lg:row-start-1 mt-24 md:mt-0 lg:mt-32">
                     <div class="w-full max-w-[320px]">
                         <CircleCard />
                     </div>
                 </div>
-
             </div>
         </div>
 
