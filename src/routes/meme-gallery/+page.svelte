@@ -1,6 +1,7 @@
 <script>
   import Frame from '$lib/components/Frame.svelte';
   import MemeCard from '$lib/components/MemeCard.svelte';
+  import StickerBar from '$lib/components/StickerBar.svelte';
 </script>
 
 <div class="min-h-screen bg-cover bg-center bg-no-repeat relative overflow-hidden" style="background-image: url('/assets/bg.png');">
@@ -35,7 +36,7 @@
     <div id="backNav">
       <a href="/" style="height: fit-content;">
         <div>
-          <img src="/assets/back arrow.svg" style="width: 1vw;"/>
+          <img src="/assets/back arrow.svg" style="width: 25px;"/>
         </div>
       </a>
     </div>
@@ -97,6 +98,8 @@
           The humor comes from the barely contained smile." thumbnail="/assets/Baby.png" thumbnailGif="/assets/AI_baby.gif" reference={"/assets/AI_Baby.png"} rotation={-6.32} />
       </div>
     </div>
+
+    <StickerBar/>
   </div>
 </div>
 
@@ -125,7 +128,7 @@
     gap: 47px;
     align-items: flex-start;
   }
-  /* absolute left-[60px] top-[60px] flex justify-center items-center */
+  
   #backNav{
     position: absolute;
     left: 60px;
@@ -135,8 +138,9 @@
     align-items: center;
     justify-content: center;
 
-    width: 3vw; 
-    height: 3vw; 
+    width: fit-content; 
+    height: fit-content;
+    padding: 8px;
     
     border-radius: 5px;
     border: #B5684E solid 1px;
@@ -145,8 +149,8 @@
   }
 
   #backNav div{
-    width: 2.25vw; 
-    height: 2.25vw; 
+    width: 44px; 
+    height: 44px; 
 
     display: flex; 
     align-items: center;
@@ -162,6 +166,7 @@
   }
 
   #backNav div:hover{
-    background: #8D5239 !important;
+    background: #56FCF9 !important;
+    cursor: pointer;
   }
 </style>

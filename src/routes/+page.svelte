@@ -4,6 +4,7 @@
     import Workshops from "$lib/components/Workshops.svelte";
     import DateCard from "$lib/components/DateCard.svelte";
     import CircleCard from "$lib/components/CircleCard.svelte";
+    import StickerBar from "$lib/components/StickerBar.svelte";
 </script>
 
 <div class="min-h-screen bg-cover bg-center bg-no-repeat relative overflow-hidden" style="background-image: url('/assets/bg.png');">
@@ -66,5 +67,8 @@
                 </div>
             </div>
         </div>
+
+        <StickerBar/>
+
     </div>
 </div>
