@@ -1,7 +1,7 @@
 <script>
 </script>
 
-<div class="rotate-[-2deg] relative">
+<div class="rotate-[-8deg] relative">
     <div class="absolute z-10" style="left: 145px; top: -15px;">
         <div class="w-[99px] h-[72px] flex items-center justify-center">
             <div style="transform: rotate(-27.55deg);">

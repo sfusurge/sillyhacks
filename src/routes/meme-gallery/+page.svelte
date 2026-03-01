@@ -50,58 +50,53 @@
         <p class="gallery-subtitle">Click On One to Expand</p>
       </div>
 
-      <!-- Row 1 -->
-      <div class="meme-row">
-        <MemeCard title="Thinking Monkey" description="This meme shows a monkey touching its chin as if thinking. 
-        It’s used to express confusion, suspicion, or trying to process something that doesn’t make sense. 
-        The humor comes from the exaggerated “thinking hard” expression." 
-        thumbnail="/assets/Mnkey_Think.png" thumbnailGif="/assets/Monkey_think.gif" reference={"/assets/Thinking_Monke.webp"} rotation={-6.32} />
+      <div class="w-full max-w-6xl px-6 grid grid-cols-1 sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-12">
+          <MemeCard title="Thinking Monkey" description="This meme shows a monkey touching its chin as if thinking. 
+          It’s used to express confusion, suspicion, or trying to process something that doesn’t make sense. 
+          The humor comes from the exaggerated “thinking hard” expression." 
+          thumbnail="/assets/Mnkey_Think.png" thumbnailGif="/assets/Monkey_think.gif" reference={"/assets/Thinking_Monke.webp"} rotation={-6.32} />
 
-        <MemeCard title="Mspaint Stick Man" description="It shows the classic MS Paint character holding up a peace sign 
-        like posing for a photo. It’s usually used sarcastically in awkward or chaotic situations.
-        " thumbnail="/assets/Peace_Teeheeheeheeehee.png" thumbnailGif="/assets/Peace_sign.gif" reference={"/assets/MSpaint_Stick_Man.jpg"} rotation={-6.32} />
+          <MemeCard title="Mspaint Stick Man" description="It shows the classic MS Paint character holding up a peace sign 
+          like posing for a photo. It’s usually used sarcastically in awkward or chaotic situations.
+          " thumbnail="/assets/Peace_Teeheeheeheeehee.png" thumbnailGif="/assets/Peace_sign.gif" reference={"/assets/MSpaint_Stick_Man.jpg"} rotation={-6.32} />
 
-        <MemeCard title="Roll Safe" description="This meme shows someone tapping their head as if they’ve 
-        had a genius idea. It’s used sarcastically to point out flawed or overly simple logic. 
-        The humor comes from pretending a bad idea is actually smart." thumbnail="/assets/Thinker.png" 
-        thumbnailGif="/assets/Thinker.gif" reference={"/assets/Roll_Safe.webp"} rotation={-6.32} />
+          <MemeCard title="Roll Safe" description="This meme shows someone tapping their head as if they’ve 
+          had a genius idea. It’s used sarcastically to point out flawed or overly simple logic. 
+          The humor comes from pretending a bad idea is actually smart." thumbnail="/assets/Thinker.png" 
+          thumbnailGif="/assets/Thinker.gif" reference={"/assets/Roll_Safe.webp"} rotation={-6.32} />
 
-        <MemeCard title="Surprised Pikachu" description="This meme shows Pikachu with a shocked expression. 
-        It’s used when someone reacts with surprise to something that was clearly predictable. 
-        The humor comes from pointing out the obvious outcome." thumbnail="/assets/Shocked_Sparkachu.png" 
-        thumbnailGif="/assets/Surprised_Pika.gif" reference={"/assets/Surprised_Pikachu.jpg"} rotation={-6.32}/>
+          <MemeCard title="Surprised Pikachu" description="This meme shows Pikachu with a shocked expression. 
+          It’s used when someone reacts with surprise to something that was clearly predictable. 
+          The humor comes from pointing out the obvious outcome." thumbnail="/assets/Shocked_Sparkachu.png" 
+          thumbnailGif="/assets/Surprised_Pika.gif" reference={"/assets/Surprised_Pikachu.jpg"} rotation={-6.32}/>
 
-        <MemeCard title="Why You Laughing" description="This meme highlights an awkward moment where something 
-        serious is met with laughter. The humor comes from the contrast, and it’s often used when someone 
-        is trying not to laugh and makes it hilarious face. " thumbnail="/assets/Speed.png" 
-        thumbnailGif="/assets/Please_speed.gif" reference={'/assets/Speed_No_Laugh.png'} rotation={-6.32} />
+          <MemeCard title="Why You Laughing" description="This meme highlights an awkward moment where something 
+          serious is met with laughter. The humor comes from the contrast, and it’s often used when someone 
+          is trying not to laugh and makes it hilarious face. " thumbnail="/assets/Speed.png" 
+          thumbnailGif="/assets/Please_speed.gif" reference={'/assets/Speed_No_Laugh.png'} rotation={-6.32} />
+
+          <MemeCard title="Duck Knife" description="This meme shows a harmless looking duck holding a knife. 
+          The humor comes from the contrast between its cute appearance and the small but unexpected threat." 
+          thumbnail="/assets/Scummyduckknife.png" thumbnailGif="/assets/Duck_knife.gif" reference={"/assets/Knife_Duck.webp"} rotation={-6.32} />
+
+          <MemeCard title="Cooked Dog" description="This meme shows a dog looking completely exhausted. 
+          It’s used to express feeling defeated or overwhelmed in a dramatic way." thumbnail="/assets/Cooked sparky.png" thumbnailGif="/assets/Cooked.gif" 
+          reference={"/assets/Cooked_Dog.webp"} rotation={-6.32} />
+
+          <MemeCard title="Time Ticking" description="This meme shows someone pointing at a clock to signal urgency. 
+          It’s used when time is running out or when someone needs to hurry up. 
+          The humor comes from dramatically emphasizing the pressure of time." 
+          thumbnail="/assets/Stormby rabbit tomer.png" thumbnailGif="/assets/Time_rabbit.gif" reference={"/assets/Time_Ticking.gif"} rotation={-6.32} />
+
+          <MemeCard title="Biting Laptop" description="This meme shows someone biting their laptop out of frustration. 
+          It’s used to express extreme stress or anger while working online. 
+          The humor comes from exaggerating tech frustration in a dramatic way." 
+          thumbnail="/assets/Laptop biter.png" thumbnailGif="/assets/Laptop_bite.gif" reference={"/assets/Laptop_Bite.webp"} rotation={-6.32} />
+
+          <MemeCard title="A.I. Baby" description="This meme shows a baby trying not to laugh. 
+          It’s used when something is funny and you’re trying to hold back the laughter. 
+          The humor comes from the barely contained smile." thumbnail="/assets/Baby.png" thumbnailGif="/assets/AI_baby.gif" reference={"/assets/AI_Baby.png"} rotation={-6.32} />
       </div>
-
-      <!-- Row 2 -->
-      <div class="meme-row">
-        <MemeCard title="Duck Knife" description="This meme shows a harmless looking duck holding a knife. 
-        The humor comes from the contrast between its cute appearance and the small but unexpected threat." 
-        thumbnail="/assets/Scummyduckknife.png" thumbnailGif="/assets/Duck_knife.gif" reference={"/assets/Knife_Duck.webp"} rotation={-6.32} />
-
-        <MemeCard title="Cooked Dog" description="This meme shows a dog looking completely exhausted. 
-        It’s used to express feeling defeated or overwhelmed in a dramatic way." thumbnail="/assets/Cooked sparky.png" thumbnailGif="/assets/Cooked.gif" 
-        reference={"/assets/Cooked_Dog.webp"} rotation={-6.32} />
-
-        <MemeCard title="Time Ticking" description="This meme shows someone pointing at a clock to signal urgency. 
-        It’s used when time is running out or when someone needs to hurry up. 
-        The humor comes from dramatically emphasizing the pressure of time." 
-        thumbnail="/assets/Stormby rabbit tomer.png" thumbnailGif="/assets/Time_rabbit.gif" reference={"/assets/Time_Ticking.gif"} rotation={-6.32} />
-
-        <MemeCard title="Biting Laptop" description="This meme shows someone biting their laptop out of frustration. 
-        It’s used to express extreme stress or anger while working online. 
-        The humor comes from exaggerating tech frustration in a dramatic way." 
-        thumbnail="/assets/Laptop biter.png" thumbnailGif="/assets/Laptop_bite.gif" reference={"/assets/Laptop_Bite.webp"} rotation={-6.32} />
-
-        <MemeCard title="A.I. Baby" description="This meme shows a baby trying not to laugh. 
-        It’s used when something is funny and you’re trying to hold back the laughter. 
-        The humor comes from the barely contained smile." thumbnail="/assets/Baby.png" thumbnailGif="/assets/AI_baby.gif" reference={"/assets/AI_Baby.png"} rotation={-6.32} />
-      </div>
-
     </div>
 
     <StickerBar/>

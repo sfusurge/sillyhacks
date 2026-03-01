@@ -74,4 +74,9 @@
             </div>
         </div>
     </div>
+    <div class="absolute left-1/2 top-0 pointer-events-none z-20" style="transform: translate(-50%,-50%);">
+        <div class="w-[80px] h-[80px] flex items-center justify-center" style="transform: rotate(-3.48deg);">
+            <img src="/assets/starpin.svg" alt="" class="w-full h-full object-contain" />
+        </div>
+    </div>
 </div>

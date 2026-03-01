@@ -68,3 +68,11 @@
 body {
     font-family: var(--font-geist), sans-serif;
 }
+@media (min-width: 744px) {
+  /* treat this as your "md" breakpoint */
+  .your-scale-or-layout-class { 
+    /* example: switch to two-column layout */
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
