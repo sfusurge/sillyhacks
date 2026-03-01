@@ -1,51 +1,51 @@
 export const stickers = [
     {
-        static: "/assets/Mnkey_Think.png",
+        static: "/assets/Mnkey_Think.webp",
         animated: "/assets/Monkey_think.gif",
         size: 70
     },
     {
-        static: "/assets/Peace_Teeheeheeheeehee.png",
+        static: "/assets/Peace_Teeheeheeheeehee.webp",
         animated: "/assets/Peace_sign.gif",
         size: 70
     },
     {
-        static: "/assets/Thinker.png",
+        static: "/assets/Thinker.webp",
         animated: "/assets/Thinker.gif",
         size: 70
     },
     {
-        static: "/assets/Shocked_Sparkachu.png",
+        static: "/assets/Shocked_Sparkachu.webp",
         animated: "/assets/Surprised_Pika.gif",
         size: 75
     },
     {
-        static: "/assets/Speed.png",
+        static: "/assets/Speed.webp",
         animated: "/assets/Please_speed.gif",
         size: 75
     },
     {
-        static: "/assets/Scummyduckknife.png",
+        static: "/assets/Scummyduckknife.webp",
         animated: "/assets/Duck_knife.gif",
         size: 75
     },
     {
-        static: "/assets/Cooked sparky.png",
+        static: "/assets/Cooked sparky.webp",
         animated: "/assets/Cooked.gif",
         size: 70
     },
     {
-        static: "/assets/Stormby rabbit tomer.png",
+        static: "/assets/Stormby rabbit tomer.webp",
         animated: "/assets/Time_rabbit.gif",
         size: 60
     },
     {
-        static: "/assets/Laptop biter.png",
+        static: "/assets/Laptop biter.webp",
         animated: "/assets/Laptop_bite.gif",
         size: 80
     },
     {
-        static: "/assets/Baby.png",
+        static: "/assets/Baby.webp",
         animated: "/assets/AI_baby.gif",
         size: 60
     }

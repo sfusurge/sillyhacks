@@ -24,7 +24,7 @@
 >
   <div class="tack">
     <img 
-      src="/assets/sparkyoval.svg" 
+      src="/assets/sparkyoval.webp" 
       alt="" 
       aria-hidden="true" 
       style="width: 56.829px; transform: rotate(-19.85deg);" 
