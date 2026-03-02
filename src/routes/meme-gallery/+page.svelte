@@ -46,7 +46,7 @@
 
       <!-- Title -->
       <div class="text-center">
-        <h1 class="gallery-title">Meme Gallery</h1>
+        <h1 class="gallery-title font-handwriting">Meme Gallery</h1>
         <p class="gallery-subtitle">Click On One to Expand</p>
       </div>
 
@@ -104,13 +104,7 @@
 </div>
 
 <style>
-  @font-face {
-    font-family: 'FigmaHand';
-    src: url('/assets/font/Figma-Hand-Regular.ttf') format('truetype');
-  }
-
   .gallery-title {
-    font-family: 'FigmaHand', cursive;
     font-size: 1.75rem;
     font-weight: normal;
     color: #f0ece0;
