@@ -66,11 +66,11 @@
         </div>
         
         <div class="absolute" style="left: 80.82px; top: 347.58px; transform: rotate(-7.29deg);">
-            <div class="bg-white border-2 border-black rounded-[4px] px-[10px] py-[10px] cursor-pointer hover:bg-gray-50 transition-colors">
+            <a href="https://portal.sfusurge.com/application" target="_blank" rel="noopener noreferrer" class="bg-white border-2 border-black rounded-[4px] px-[10px] py-[10px] inline-block cursor-pointer hover:bg-gray-50 transition-colors">
                 <p class="font-handwriting text-[16px] text-text-dark leading-normal">
                     Hacker Application
                 </p>
-            </div>
+            </a>
         </div>
         
         <div class="absolute w-[22.55px] h-[23.28px]" style="left: 35.39px; top: 413.85px;">
