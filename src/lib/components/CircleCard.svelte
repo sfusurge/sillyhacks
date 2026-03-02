@@ -9,7 +9,7 @@
             <div class="absolute inset-0 flex items-center justify-center pointer-events-none">
                 <div class="w-[542px] h-[659px] flex items-center justify-center" style="margin-left: -113px; margin-top: -171px;">
                     <div style="transform: rotate(79.34deg); width: 587px; height: 440px;">
-                        <img src="/assets/texture_coarse.png" alt="" class="w-full h-full object-cover opacity-40" />
+                        <img src="/assets/texture_coarse.webp" alt="" class="w-full h-full object-cover opacity-40" />
                     </div>
                 </div>
             </div>
@@ -17,7 +17,7 @@
             <div class="absolute inset-0 flex items-center justify-center pointer-events-none mix-blend-soft-light">
                 <div class="w-[640px] h-[484px] flex items-center justify-center" style="margin-left: -161px; margin-top: -84px;">
                     <div style="transform: rotate(169.66deg); width: 580px; height: 386px;">
-                        <img src="/assets/texture_light.png" alt="" class="w-full h-full object-cover opacity-40" />
+                        <img src="/assets/texture_light.webp" alt="" class="w-full h-full object-cover opacity-40" />
                     </div>
                 </div>
             </div>
@@ -29,7 +29,7 @@
             <div class="absolute -left-[7px] top-[120px] w-[216px] h-[216px]">
                 <div class="w-full h-full flex items-center justify-center" style="transform: rotate(24.8deg);">
                     <div class="relative w-[163px] h-[163px] rounded-[5px] overflow-hidden">
-                        <img src="/assets/hampter.svg" alt="" class="absolute inset-0 max-w-none object-cover size-full rounded-[5px]" />
+                        <img src="/assets/hampter.webp" alt="" class="absolute inset-0 max-w-none object-cover size-full rounded-[5px]" />
                     </div>
                 </div>
             </div>
@@ -54,7 +54,7 @@
 
     <div class="absolute pointer-events-none" style="right:90px; top:18px; transform: translate(4px,-2px) rotate(6deg); z-index:20;">
         <div class="w-[90px] h-[34px]">
-            <img src="/assets/blueribbonthick.svg" alt="" class="w-full h-full object-contain" />
+            <img src="/assets/blueribbonthick.webp" alt="" class="w-full h-full object-contain" />
         </div>
     </div>
 </div>
