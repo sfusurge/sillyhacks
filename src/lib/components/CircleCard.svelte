@@ -26,7 +26,7 @@
 
     <div class="absolute inset-0 flex items-center justify-center pointer-events-none">
         <div class="w-[317px] h-[317px] rounded-full relative overflow-hidden">
-            <div class="absolute -left-[7px] top-[92px] w-[216px] h-[216px]">
+            <div class="absolute -left-[7px] top-[120px] w-[216px] h-[216px]">
                 <div class="w-full h-full flex items-center justify-center" style="transform: rotate(24.8deg);">
                     <div class="relative w-[163px] h-[163px] rounded-[5px] overflow-hidden">
                         <img src="/assets/hampter.webp" alt="" class="absolute inset-0 max-w-none object-cover size-full rounded-[5px]" />
@@ -36,17 +36,17 @@
         </div>
     </div>
 
-    <div class="absolute left-[73px] top-[87px]" style="transform: rotate(6.32deg);">
+    <div class="absolute left-[73px] top-[87px] w-[203px]" style="transform: rotate(6.32deg);">
         <div class="relative top-0 left-0">
-            <div class="bg-orange-light border-2 border-black rounded-[4px] px-[10px] py-[10px] cursor-pointer hover:bg-orange-hover transition-colors">
+            <div class="bg-orange-light border-2 border-black rounded-[4px] px-[10px] py-[10px] cursor-pointer hover:bg-orange-hover transition-colors w-full text-center">
                 <p class="font-handwriting text-[16px] text-text-dark leading-normal">FAQ</p>
             </div>
         </div>
     </div>
 
-    <div class="absolute left-[48px] top-[140px]" style="transform: rotate(11.79deg);">
-        <div class="relative top-0 left-0">
-            <a href="/meme-gallery" class="bg-orange-light border-2 border-black rounded-[4px] px-[10px] py-[10px] inline-block hover:bg-orange-hover transition-colors">
+    <div class="absolute left-[48px] top-[140px] w-[203px]" style="transform: rotate(11.79deg);">
+        <div class="relative w-full">
+            <a href="/meme-gallery" class="bg-orange-light border-2 border-black rounded-[4px] px-[10px] py-[10px] inline-block hover:bg-orange-hover transition-colors w-full text-center mt-3">
                 <p class="font-handwriting text-[16px] text-text-dark leading-normal">Meme Gallery</p>
             </a>
         </div>

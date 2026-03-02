@@ -1,3 +1,6 @@
+import { writable } from "svelte/store";
+
+
 export const stickers = [
     {
         static: "/assets/Mnkey_Think.webp",
@@ -51,12 +54,8 @@ export const stickers = [
     }
 ];
 
-export var spraySticker = true;
-export var changeSprayState = (state: boolean) => {
-    spraySticker = state;
-}
+export const spraySticker = writable(true);
+export const currentSticker = writable(0);
 
-export var currentSticker = 0;
-export var setSticker = (i: number) => {
-    currentSticker = i;
-}
+export const changeSprayState = (state: boolean) => spraySticker.set(state);
+export const setSticker = (i: number) => currentSticker.set(i);

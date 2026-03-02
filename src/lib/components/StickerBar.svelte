@@ -1,56 +1,66 @@
 <script lang="ts">
     import { stickers, spraySticker, changeSprayState, currentSticker, setSticker } from "./StickerManager.ts";
     
-    var sprayState = $state(spraySticker);
-    var selectedSticker = $state(currentSticker);
+    //var sprayState = $state(spraySticker);
+   // var selectedSticker = $state(currentSticker);
 
-    var websiteElement: HTMLElement;
+    let websiteElement: HTMLElement;
     
     const toggleSpray = (state: boolean) => {
         changeSprayState(state);
-        sprayState = state;
+        //sprayState = state;
     }
     const chooseSticker = (i: number) => {
         setSticker(i);
-        selectedSticker = i;
+        //selectedSticker = i;
     }
 
     const addSticker = (e:MouseEvent) => {
-        if(websiteElement && sprayState){
-            let sticker = document.createElement("img");
-            sticker.src = stickers[selectedSticker].animated;
-            sticker.style.position = "absolute";
-            sticker.style.left = `${e.clientX - 50}px`;
-            sticker.style.top = `${e.clientY - 50}px`;
-            sticker.style.height = `100px`;
-            sticker.style.width = `100px`;
-            websiteElement.appendChild(sticker);
-            setTimeout(() => {
-                if(sticker){
-                    websiteElement.removeChild(sticker);
-                }
-            }, 5000)
-        }
+        if (!websiteElement || !$spraySticker) return;
+
+        const rect = websiteElement.getBoundingClientRect();
+        // account for CSS transforms/scale between layout and measured rect
+        const scaleX = rect.width / (websiteElement.clientWidth || rect.width) || 1;
+        const scaleY = rect.height / (websiteElement.clientHeight || rect.height) || 1;
+
+        const size = stickers[$currentSticker]?.size ?? 100;
+        // coordinates relative to the element (compensate scale) and center the sticker
+        const x = (e.clientX - rect.left) / scaleX - size / 2;
+        const y = (e.clientY - rect.top) / scaleY - size / 2;
+
+        const sticker = document.createElement("img");
+        sticker.src = stickers[$currentSticker].animated;
+        sticker.style.position = "absolute";
+        sticker.style.left = `${x}px`;
+        sticker.style.top = `${y}px`;
+        sticker.style.width = `${size}px`;
+        sticker.style.height = `${size}px`;
+        sticker.style.pointerEvents = "none";
+        websiteElement.appendChild(sticker);
+
+        setTimeout(() => {
+            if (sticker && sticker.parentElement) sticker.parentElement.removeChild(sticker);
+        }, 5000);
     }
 </script>
 
-<div id="screen" on:click={addSticker} bind:this={websiteElement} class={`${sprayState ? "interactive" : ""}`}></div>
+<div id="screen" on:click={addSticker} bind:this={websiteElement} class={$spraySticker ? "interactive" : ""}></div>
 <div id="stickerToggle">
-    <div on:click={() => {toggleSpray(false)}} class={sprayState ? "" : "active"}>
+    <div on:click={() => {toggleSpray(false)}} class={$spraySticker ? "" : "active"}>
         <img src="/assets/pointer.svg" style="width: 25px;"/>
     </div>
-    <div on:click={() => {toggleSpray(true)}} class={sprayState ? "active" : ""}>
+    <div on:click={() => {toggleSpray(true)}} class={$spraySticker ? "active" : ""}>
         <img src="/assets/spraycan.svg" style="width: 15px;"/>
     </div>
 </div>
-{#if sprayState}
+{#if $spraySticker}
     <div id="stickerInstructions" class="z-11">
         <p>Click Anywhere to Add Spray</p>
     </div>
     <div id="stickerBar">
         {#each stickers as s, i}
-            <div id="stickerSlot" class={i == selectedSticker ? "active" : ""} on:click={() => {chooseSticker(i)}}>
-                <img src={i == selectedSticker ? s.animated : s.static} style={s.size ? `min-width: ${s.size}px;`: ""}/>
+            <div id="stickerSlot" class={i == $currentSticker ? "active" : ""} on:click={() => {chooseSticker(i)}}>
+                <img src={i == $currentSticker ? s.animated : s.static} style={s.size ? `min-width: ${s.size}px;`: ""}/>
             </div>
         {/each}
     </div>
