@@ -116,10 +116,6 @@
                 </div>
             </div>
 
-            <div class="absolute left-[794px] top-[75px] w-[80px] h-[80px] z-10">
-                <img src="/assets/starpin.svg" alt="" class="w-full h-full" />
-            </div>
-
             <div class="absolute left-[1066px] top-[625px] w-[291px] h-[343px] mix-blend-color-dodge pointer-events-none opacity-50 z-0">
                 <div class="w-full h-full flex items-center justify-center">
                     <div style="transform: rotate(8.64deg);">
