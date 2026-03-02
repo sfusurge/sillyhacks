@@ -8,6 +8,8 @@
 </script>
 
 <div class="min-h-screen xl:h-screen overflow-x-hidden xl:overflow-hidden bg-cover bg-center bg-no-repeat relative xl:flex xl:flex-col xl:items-center" style="background-image: url('/assets/bg.png');">
+    <img src="/assets/DescriptionLeft.png" alt="Description left" class="fixed bottom-10 left-8 w-[215px] h-[45px] pointer-events-none select-none opacity-30" />
+    <img src="/assets/ContactInfo.png" alt="Contact Info" class="fixed bottom-10 right-8 w-[116px] h-[62px] pointer-events-none select-none opacity-30" />
     <Frame />
 
     <div class="xl:hidden relative top-8 left-8 w-66 h-auto z-20 flex flex-col items-start">

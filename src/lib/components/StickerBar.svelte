@@ -1,10 +1,10 @@
 <script lang="ts">
     import { stickers, spraySticker, changeSprayState, currentSticker, setSticker } from "./StickerManager.ts";
     
-    var sprayState = $state(spraySticker);
-    var selectedSticker = $state(currentSticker);
+    //var sprayState = $state(spraySticker);
+   // var selectedSticker = $state(currentSticker);
 
-    var websiteElement: HTMLElement;
+    let websiteElement: HTMLElement;
     
     const toggleSpray = (state: boolean) => {
         changeSprayState(state);
@@ -44,16 +44,16 @@
     }
 </script>
 
-<div id="screen" on:click={addSticker} bind:this={websiteElement} class={$sprayState ? "interactive" : ""}></div>
+<div id="screen" on:click={addSticker} bind:this={websiteElement} class={$spraySticker ? "interactive" : ""}></div>
 <div id="stickerToggle">
-    <div on:click={() => {toggleSpray(false)}} class={sprayState ? "" : "active"}>
+    <div on:click={() => {toggleSpray(false)}} class={$spraySticker ? "" : "active"}>
         <img src="/assets/pointer.svg" style="width: 25px;"/>
     </div>
-    <div on:click={() => {toggleSpray(true)}} class={sprayState ? "active" : ""}>
+    <div on:click={() => {toggleSpray(true)}} class={$spraySticker ? "active" : ""}>
         <img src="/assets/spraycan.svg" style="width: 15px;"/>
     </div>
 </div>
-{#if sprayState}
+{#if $spraySticker}
     <div id="stickerInstructions" class="z-11">
         <p>Click Anywhere to Add Spray</p>
     </div>
