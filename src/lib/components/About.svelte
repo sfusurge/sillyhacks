@@ -2,10 +2,10 @@
 </script>
 
 <div class="rotate-[-8deg] relative">
-    <div class="absolute z-10" style="left: 145px; top: -15px;">
+    <div class="absolute z-10" style="left: 145px; top: -35px;">
         <div class="w-[99px] h-[72px] flex items-center justify-center">
             <div style="transform: rotate(-27.55deg);">
-                <img src="/assets/ribbon.webp" alt="" class="w-[95px] h-[32px]" />
+                <img src="/assets/ribbon.webp" alt="" class="w-[95px] h-[37px]" />
             </div>
         </div>
     </div>
@@ -14,6 +14,14 @@
         <div class="w-[100px] h-[62px] flex items-center justify-center">
             <div style="transform: rotate(19.66deg);">
                 <img src="/assets/ribbon.webp" alt="" class="w-[95px] h-[32px]" />
+            </div>
+        </div>
+    </div>
+
+    <div class="absolute pointer-events-none" style="left:5px; top:10px; transform: translate(4px,-2px) rotate(6deg); z-index:20;">
+        <div class="w-[45px] h-[17px]" style="transform: rotate(-6deg);">
+            <div>
+                <img src="/assets/pin.webp" alt="" class="w-full h-full object-contain" />
             </div>
         </div>
     </div>

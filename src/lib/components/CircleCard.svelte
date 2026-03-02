@@ -53,8 +53,18 @@
     </div>
 
     <div class="absolute pointer-events-none" style="right:90px; top:18px; transform: translate(4px,-2px) rotate(6deg); z-index:20;">
-        <div class="w-[90px] h-[34px]">
-            <img src="/assets/blueribbonthick.webp" alt="" class="w-full h-full object-contain" />
+        <div class="w-[90px] h-[34px]" style="transform: rotate(-13.85deg);">
+            <div>
+                <img src="/assets/blueribbonthick.webp" alt="" class="w-full h-full object-contain" />
+            </div>
+        </div>
+    </div>
+
+    <div class="absolute pointer-events-none" style="right:200px; top:35px; transform: translate(4px,-2px) rotate(6deg); z-index:20;">
+        <div class="w-[45px] h-[17px]" style="transform: rotate(-6deg);">
+            <div>
+                <img src="/assets/pin.webp" alt="" class="w-full h-full object-contain" />
+            </div>
         </div>
     </div>
 </div>

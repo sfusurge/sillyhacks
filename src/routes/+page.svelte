@@ -113,17 +113,7 @@
                     <CircleCard />
                 </div>
 
-                <div class="absolute z-10" style="left: 1230px; top: 203px;">
-                    <div class="w-[77px] h-[48px] flex items-center justify-center">
-                        <div style="transform: rotate(-13.85deg);">
-                            <img src="/assets/blueribbonthick.webp" alt="" class="w-[71px] h-[32px]" />
-                        </div>
-                    </div>
-                </div>
-
-                <div class="absolute left-[794px] top-[107px] w-[80px] h-[80px] z-10">
-                    <img src="/assets/starpin.webp" alt="" class="w-full h-full" />
-                </div>
+                
 
                 <div class="absolute left-[1066px] top-[455px] w-[291px] h-[343px] mix-blend-color-dodge pointer-events-none opacity-50 z-0">
                     <div class="w-full h-full flex items-center justify-center">
