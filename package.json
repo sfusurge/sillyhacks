@@ -47,5 +47,8 @@
 	},
 	"keywords": [
 		"svelte"
-	]
+	],
+	"dependencies": {
+		"@sveltejs/adapter-static": "^3.0.10"
+	}
 }
