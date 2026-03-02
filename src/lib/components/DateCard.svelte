@@ -2,6 +2,15 @@
 </script>
 
 <div class="rotate-[-10.45deg]">
+
+    <div class="absolute left-[150px] top-[-30px] z-[999] pointer-events-none">
+        <div class="w-[69px] h-[56px] flex items-center justify-center">
+            <div style="transform: rotate(-20.47deg);">
+                <img src="/assets/sparkyoval.webp" alt="" class="w-[64px] h-[59px]" />
+            </div>
+        </div>
+    </div>
+
     <div class="relative w-[383px] h-[227px] bg-blue-primary border-2 border-blue-border shadow-[3px_6px_8px_0px_rgba(0,0,0,0.8)] overflow-hidden">
         <div class="absolute -left-[27px] -top-[20px] w-[443px] h-[589px] pointer-events-none">
             <div class="w-full h-full flex items-center justify-center" style="transform: rotate(89.79deg);">
@@ -25,14 +34,6 @@
             <div class="w-full h-full flex items-center justify-center" style="transform: rotate(-10.13deg);">
                 <div class="relative w-[185px] h-[104px] overflow-hidden">
                     <img src="/assets/sfu.webp" alt="" class="absolute -left-[31%] -top-[30%] w-[162%] h-[162%] max-w-none object-cover" />
-                </div>
-            </div>
-        </div>
-
-        <div class="absolute left-[150px] top-[-20px] z-[999] pointer-events-none">
-            <div class="w-[69px] h-[56px] flex items-center justify-center">
-                <div style="transform: rotate(-6.47deg);">
-                    <img src="/assets/sparkyoval.webp" alt="" class="w-[64px] h-[49px]" />
                 </div>
             </div>
         </div>

@@ -29,7 +29,7 @@
     <div class="absolute left-[-40px] top-[399px] z-10">
         <div class="w-[78px] h-[70px] flex items-center justify-center">
             <div style="transform: rotate(22.96deg);">
-                <img src="/assets/sparkyoval.webp" alt="" class="w-[64px] h-[49px]" />
+                <img src="/assets/sparkyoval.webp" alt="" class="w-[64px] h-[59px]" />
             </div>
         </div>
     </div>
