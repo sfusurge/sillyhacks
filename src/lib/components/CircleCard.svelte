@@ -52,7 +52,7 @@
         </div>
     </div>
 
-    <div class="absolute pointer-events-none" style="right:90px; top:18px; transform: translate(4px,-2px) rotate(6deg); z-index:20;">
+    <div class="absolute pointer-events-none" style="right:90px; top:18px; transform: translate(4px,-2px) rotate(160deg); z-index:20;">
         <div class="w-[90px] h-[34px]">
             <img src="/assets/blueribbonthick.webp" alt="" class="w-full h-full object-contain" />
         </div>
