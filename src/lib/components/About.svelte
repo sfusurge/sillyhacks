@@ -38,14 +38,14 @@
         <!-- lighter overlay -->
         <div class="absolute -left-[26px] -top-[19px] w-[443px] h-[589px] pointer-events-none">
             <div class="w-full h-full flex items-center justify-center" style="transform: rotate(89.79deg);">
-                <img src="/assets/texture_coarse.webp" alt="" class="w-[587px] h-[440px] max-w-none object-cover opacity-48" />
+                <img src="/assets/noise.png" alt="" class="w-[587px] h-[440px] max-w-none object-cover opacity-48" />
             </div>
         </div>
         
         <!-- darker overlay -->
         <div class="absolute -left-[70px] -top-[181px] w-[567px] h-[819px] pointer-events-none">
             <div class="w-full h-full flex items-center justify-center" style="transform: rotate(92.67deg);">
-                <img src="/assets/texture_light.webp" alt="" class="w-[795px] h-[530px] max-w-none object-cover opacity-61" />
+                <img src="/assets/noise.png" alt="" class="w-[795px] h-[530px] max-w-none object-cover opacity-61" />
             </div>
         </div>
         
