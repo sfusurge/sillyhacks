@@ -7,7 +7,7 @@
     import StickerBar from "$lib/components/StickerBar.svelte";
 </script>
 
-<div class="min-h-screen xl:h-screen overflow-x-hidden xl:overflow-hidden bg-cover bg-center bg-no-repeat relative xl:flex xl:flex-col xl:items-center" style="background-image: url('/assets/bg.png');">
+<div class="min-h-screen xl:h-screen bg overflow-x-hidden xl:overflow-hidden bg-center bg-repeat relative xl:flex xl:flex-col xl:items-center" style="background-image: url('/assets/bg noise.jpg');">
     <img src="/assets/DescriptionLeft.png" alt="Description left" class="fixed bottom-10 left-8 w-[215px] h-[45px] pointer-events-none select-none opacity-30" />
     <img src="/assets/ContactInfo.png" alt="Contact Info" class="fixed bottom-10 right-8 w-[116px] h-[62px] pointer-events-none select-none opacity-70" />
     <Frame />
@@ -145,5 +145,9 @@
         width: 1400px;
         min-height: 100vh;
         flex-shrink: 0;
+    }
+    
+    .bg{
+        background-size: 50px;
     }
 </style>

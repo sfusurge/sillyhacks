@@ -4,7 +4,7 @@
   import StickerBar from '$lib/components/StickerBar.svelte';
 </script>
 
-<div class="min-h-screen bg-cover bg-center bg-no-repeat relative overflow-hidden" style="background-image: url('/assets/bg.webp');">
+<div class="min-h-screen bg bg-center bg-repeat relative overflow-hidden" style="background-image: url('/assets/bg noise.jpg');">
   <img src="/assets/DescriptionLeft.png" alt="Description left" class="fixed bottom-10 left-8 w-[215px] h-[45px] pointer-events-none select-none opacity-30" />
     <img src="/assets/ContactInfo.png" alt="Contact Info" class="fixed bottom-10 right-8 w-[116px] h-[62px] pointer-events-none select-none opacity-70" />
   <Frame />
@@ -163,5 +163,9 @@
   #backNav div:hover{
     background: #56FCF9 !important;
     cursor: pointer;
+  }
+
+  .bg{
+    background-size: 50px;
   }
 </style>
