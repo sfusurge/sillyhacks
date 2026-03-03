@@ -5,7 +5,8 @@
 </script>
 
 <div class="min-h-screen bg-cover bg-center bg-no-repeat relative overflow-hidden" style="background-image: url('/assets/bg.webp');">
-
+  <img src="/assets/DescriptionLeft.png" alt="Description left" class="fixed bottom-10 left-8 w-[215px] h-[45px] pointer-events-none select-none opacity-30" />
+    <img src="/assets/ContactInfo.png" alt="Contact Info" class="fixed bottom-10 right-8 w-[116px] h-[62px] pointer-events-none select-none opacity-70" />
   <Frame />
 
   <div class="relative w-full min-h-screen flex items-start justify-center pt-8">
