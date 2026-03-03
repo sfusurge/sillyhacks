@@ -5,11 +5,11 @@
 
     <div class="absolute inset-0 flex items-center justify-center">
         <div class="relative w-[317px] h-[317px] rounded-full overflow-hidden">
-            <div class="absolute inset-0 bg-[#ED8F3E]"></div>
+            <div class="absolute inset-0 bg-[#ee8930]"></div>
             <div class="absolute inset-0 flex items-center justify-center pointer-events-none">
                 <div class="w-[542px] h-[659px] flex items-center justify-center" style="margin-left: -113px; margin-top: -171px;">
                     <div style="transform: rotate(79.34deg); width: 587px; height: 440px;">
-                        <img src="/assets/texture_coarse.webp" alt="" class="w-full h-full object-cover opacity-40" />
+                        <img src="/assets/noise.png" alt="" class="w-full h-full object-cover opacity-60" />
                     </div>
                 </div>
             </div>
@@ -17,7 +17,7 @@
             <div class="absolute inset-0 flex items-center justify-center pointer-events-none mix-blend-soft-light">
                 <div class="w-[640px] h-[484px] flex items-center justify-center" style="margin-left: -161px; margin-top: -84px;">
                     <div style="transform: rotate(169.66deg); width: 580px; height: 386px;">
-                        <img src="/assets/texture_light.webp" alt="" class="w-full h-full object-cover opacity-40" />
+                        <img src="/assets/noise.png" alt="" class="w-full h-full object-cover opacity-40" />
                     </div>
                 </div>
             </div>
