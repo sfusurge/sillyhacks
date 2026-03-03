@@ -100,13 +100,13 @@
         overflow-y: hidden;
         -webkit-overflow-scrolling: touch;
         flex-wrap: nowrap;
-        gap: 6px;
+        gap: 14px;
         padding: 7px;
         touch-action: pan-x;
     }
 
     #stickerSlot{
-        margin: 7px;
+        margin: 0px;
         width: 55px; 
         height: 55px; 
 
