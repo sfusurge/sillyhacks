@@ -45,7 +45,7 @@
 </script>
 
 <div id="screen" on:click={addSticker} bind:this={websiteElement} class={$spraySticker ? "interactive" : ""}></div>
-<div id="stickerToggle">
+<div id="stickerToggle" class="xl:scale-100 md:scale-90 scale-75 xl:right-15 xl:top-15 md:right-15 md:top-15 right-1 top-8">
     <div on:click={() => {toggleSpray(false)}} class={$spraySticker ? "" : "active"}>
         <img src="/assets/pointer.svg" style="width: 25px;"/>
     </div>
@@ -68,10 +68,10 @@
 
 <style>
     #stickerInstructions{
-        position: absolute;
+        position: fixed;
         left: auto;
         bottom: 140px;
-
+        z-index: 99999;
         width: fit-content;
         height: fit-content;
         padding: 5px 10px;
@@ -83,10 +83,10 @@
     }
 
     #stickerBar{
-        position:absolute; 
+        position:fixed; 
         left: auto; 
         bottom:50px; 
-
+        z-index: 99999;
         display:flex;
         width: auto;
         height: 75px; 
@@ -95,6 +95,14 @@
         border-radius: 10px;
         border: #AE654F solid 4px;
         z-index: 12;
+
+        overflow-x: auto;
+        overflow-y: hidden;
+        -webkit-overflow-scrolling: touch;
+        flex-wrap: nowrap;
+        gap: 6px;
+        padding: 7px;
+        touch-action: pan-x;
     }
 
     #stickerSlot{
@@ -118,9 +126,8 @@
 
     #stickerToggle{
         position: absolute;
-        right: 60px;
-        top: 60px;
-
+        
+        z-index: 99999;
         display: flex;
         align-items: center;
         justify-content: center;
@@ -176,13 +183,13 @@
         background: #56FCF9 !important;
     }
 
-    #screen{
+    #screen {
         height: 100%;
         width: 100%;
         position: absolute;
         top: 0;
-        pointer-events: none;
         z-index: 11;
+        pointer-events: none;
     }
 
     .interactive{

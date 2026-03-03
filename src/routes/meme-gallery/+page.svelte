@@ -34,7 +34,7 @@
       </div>
     </div>
 
-    <div id="backNav">
+    <div id="backNav" class="xl:scale-100 md:scale-90 scale-75 xl:left-15 xl:top-15 md:left-15 md:top-15 left-8 top-8">
       <a href="/" style="height: fit-content;">
         <div>
           <img src="/assets/back arrow.svg" style="width: 25px;"/>
@@ -46,7 +46,7 @@
     <div class="relative z-10 flex flex-col items-center gap-6">
 
       <!-- Title -->
-      <div class="text-center">
+      <div class="text-center xl:scale-100 md:scale-90 scale-75">
         <h1 class="gallery-title font-handwriting">Meme Gallery</h1>
         <p class="gallery-subtitle">Click On One to Expand</p>
       </div>
@@ -126,8 +126,7 @@
   
   #backNav{
     position: absolute;
-    left: 60px;
-    top: 60px;
+ 
 
     display: flex;
     align-items: center;

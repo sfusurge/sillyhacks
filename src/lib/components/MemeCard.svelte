@@ -44,7 +44,7 @@
   <!-- svelte-ignore a11y-click-events-have-key-events -->
   <!-- svelte-ignore a11y-no-static-element-interactions -->
   <div class="backdrop" on:click={() => isOpen = false} role="presentation">
-    <div class="popup" on:click|stopPropagation role="dialog" aria-modal="true" aria-label={title} tabindex="-1">
+    <div class="popup xl:scale-100 md:scale-90 scale-55 xl:ml-0 md:-ml-5 -ml-35" on:click|stopPropagation role="dialog" aria-modal="true" aria-label={title} tabindex="-1">
 
       <!-- Big sticky note -->
       <div class="popup-left">
