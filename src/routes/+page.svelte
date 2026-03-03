@@ -7,10 +7,10 @@
     import StickerBar from "$lib/components/StickerBar.svelte";
 </script>
 
-<div class="min-h-screen xl:h-screen overflow-x-hidden xl:overflow-hidden bg-cover bg-center bg-no-repeat relative xl:flex xl:flex-col xl:items-center" style="background-image: url('/assets/bg.png');">
-    <img src="/assets/DescriptionLeft.png" alt="Description left" class="fixed bottom-10 left-8 w-[215px] h-[45px] pointer-events-none select-none opacity-30" />
-    <img src="/assets/ContactInfo.png" alt="Contact Info" class="fixed bottom-10 right-8 w-[116px] h-[62px] pointer-events-none select-none opacity-70" />
-    <Frame />
+<div class="min-h-screen overflow-x-auto overflow-y-hidden xl:overflow-hidden bg-cover bg-center bg-no-repeat relative xl:flex xl:flex-col xl:items-center" style="background-image: url('/assets/bg.png');">
+    <img src="/assets/DescriptionLeft.png" alt="Description left" class="fixed bottom-10 left-8 xl:w-[215px] xl:h-[45px] md:w-[215px] md:h-[45px] w-[172px] h-[36px] pointer-events-none select-none opacity-30" />
+    <img src="/assets/ContactInfo.png" alt="Contact Info" class="fixed bottom-10 right-8 xl:w-[116px] xl:h-[62px] md:w-[116px] md:h-[62px] w-[93px] h-[50px] pointer-events-none select-none opacity-70" />
+    
 
     <div class="xl:hidden relative top-8 left-8 w-66 h-auto z-20 flex flex-col items-start">
         <img src="/assets/sillyhacks_logo.webp" alt="SillyHacks logo" />
@@ -21,7 +21,7 @@
             </div>
         </div>
     </div>
-
+<Frame/>
     <div class="xl:hidden w-full max-w-6xl mt-4 md:mt-15 lg:mt-8 relative z-10 ml-2 md:ml-8 lg:mx-auto lg:px-12 mr-15 md:mr-0 lg:mr-auto -mb-45 md:mb-0 lg:mb-0 overflow-hidden">
         <div class="transform origin-top md:origin-center scale-[0.70] md:scale-[0.85] lg:scale-100 mt-46 md:mt-0 lg:mt-0">
             <div class="w-full max-w-6xl grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 md:min-h-[460px] gap-8 lg:gap-8 md:gap-x-12 pl-0 md:pl-6 lg:pl-0 lg:mb-8">
@@ -113,7 +113,7 @@
                     <CircleCard />
                 </div>
 
-                
+
 
                 <div class="absolute left-[1066px] top-[455px] w-[291px] h-[343px] mix-blend-color-dodge pointer-events-none opacity-50 z-0">
                     <div class="w-full h-full flex items-center justify-center">
