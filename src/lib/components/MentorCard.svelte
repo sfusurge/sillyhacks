@@ -13,18 +13,20 @@
         <!-- darker overlay -->
         <div 
             class="absolute -left-[56px] -top-[55px] w-[485px] h-[324px] pointer-events-none" 
-            style="opacity: 0.61; background: url('/assets/noise.png') lightgray 50% / cover no-repeat; mix-blend-mode: soft-light;"
+            style="opacity: 0.90; background: url('/assets/noise.png') lightgray 50% / cover no-repeat; mix-blend-mode: soft-light;"
         >
         </div>
 
-        <div class="absolute left-[25px] top-[23px]" style="transform: rotate(-1.5deg);">
-            <p class="font-steve text-[24px] text-[#2DD4FF] leading-normal" style="text-shadow: -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000, 1px 1px 0 #000;">
+        <div class="absolute left-[25px] top-[23px] w-[200px]" style="transform: rotate(-1.5deg);">
+            <p class="font-steve text-[24px] text-[#2DD4FF] leading-tight" style="text-shadow: -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000, 1px 1px 0 #000;">
                 Apply for Judging & Mentoring
             </p>
         </div>
 
-        <div class="absolute left-0 right-0 flex justify-center" style="top: 115px">
-            <a href="https://portal.sfusurge.com/application" target="_blank" rel="noopener noreferrer" class="bg-white border-2 border-black rounded-[4px] px-[10px] py-[6px] inline-block cursor-pointer hover:bg-gray-50 transition-colors">
+        <div class="absolute left-0 right-0 flex justify-center" style="top: 100px; border-radius: 4px; border: 3px solid #FFF; background: #FFB96E; width: 203.407px; margin: 0 auto;">
+            <a href="https://portal.sfusurge.com/application" target="_blank" rel="noopener noreferrer" 
+               class="border-[2px] border-solid border-[#000] bg-[#FFD60A] rounded-[4px] flex w-full p-[10px] justify-center items-center gap-[10px] cursor-pointer hover:opacity-90 transition-opacity"
+            >
                 <p class="font-handwriting text-[16px] text-text-dark leading-normal">
                     Mentor Application
                 </p>
