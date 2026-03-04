@@ -4,6 +4,7 @@
     import Workshops from "$lib/components/Workshops.svelte";
     import DateCard from "$lib/components/DateCard.svelte";
     import CircleCard from "$lib/components/CircleCard.svelte";
+    import MentorCard from "$lib/components/MentorCard.svelte";
     import StickerBar from "$lib/components/StickerBar.svelte";
 </script>
 
@@ -36,6 +37,10 @@
 
                 <div class="w-full md:col-start-1 md:row-start-2 lg:col-start-1 lg:row-start-2 mt-36 md:mt-4 lg:mt-4">
                     <DateCard />
+                </div>
+
+                <div class="w-full md:col-start-1 md:row-start-3 lg:col-start-1 lg:row-start-3 mt-36 md:mt-4 lg:mt-4">
+                    <MentorCard />
                 </div>
 
                 <div class="w-full flex justify-center md:col-start-2 md:row-start-2 lg:col-start-2 lg:row-start-2 mt-24 md:mt-0 lg:mt-4">
@@ -109,8 +114,12 @@
                     <DateCard />
                 </div>
 
-                <div class="absolute z-10" style="left: 1066px; top: 195px;">
+                <div class="absolute z-10" style="left: 1066px; top: 320px;">
                     <CircleCard />
+                </div>
+
+                <div class="absolute z-10" style="left: 1066px; top: 120px;">
+                    <MentorCard />
                 </div>
 
 

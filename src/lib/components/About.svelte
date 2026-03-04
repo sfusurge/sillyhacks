@@ -54,7 +54,7 @@
         </div>
 
         <div class="absolute left-[51px] top-[76px]" style="transform: rotate(-0.15deg);">
-            <p class="font-steve text-[24px] text-orange-primary leading-normal">ABOUT</p>
+            <p class="font-steve text-[24px] text-orange-primary leading-normal" style="text-shadow: -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000, 1px 1px 0 #000;">ABOUT</p>
         </div>
         
         <div class="absolute left-[50px] top-[113px] w-[288px]" style="transform: rotate(-0.57deg);">
