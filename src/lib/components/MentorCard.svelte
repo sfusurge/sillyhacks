@@ -1,8 +1,8 @@
 <script>
 </script>
 
-<div class="rotate-[-6deg]">
-    <div class="relative w-[300px] h-[180px] bg-green-primary border-2 border-green-border shadow-[3px_6px_8px_0px_rgba(0,0,0,0.8)] overflow-hidden">
+<div style="transform: rotate(-10.45deg);">
+    <div class="relative w-[266.128px] h-[172.491px] bg-[#005603] border-2 border-[#9EE277] shadow-[3px_6px_8px_0px_rgba(0,0,0,0.8)] overflow-hidden">
         <!-- lighter overlay -->
         <div class="absolute -left-[27px] -top-[20px] w-[484px] h-[589px] pointer-events-none">
             <div class="w-full h-full flex items-center justify-center" style="transform: rotate(89.79deg);">
@@ -11,10 +11,10 @@
         </div>
 
         <!-- darker overlay -->
-        <div class="absolute -left-[56px] -top-[55px] w-[485px] h-[324px] pointer-events-none mix-blend-soft-light">
-            <div class="w-full h-full flex items-center justify-center" style="transform: rotate(-179.89deg);">
-                <img src="/assets/noise.png" alt="" class="w-[484px] h-[323px] max-w-none object-cover opacity-61" />
-            </div>
+        <div 
+            class="absolute -left-[56px] -top-[55px] w-[485px] h-[324px] pointer-events-none" 
+            style="opacity: 0.61; background: url('/assets/noise.png') lightgray 50% / cover no-repeat; mix-blend-mode: soft-light;"
+        >
         </div>
 
         <div class="absolute left-[25px] top-[23px]" style="transform: rotate(-1.5deg);">
