@@ -1,11 +1,14 @@
 <script lang="ts">
+    import { page } from '$app/stores';
     import { stickers, spraySticker, changeSprayState, currentSticker, setSticker } from "./StickerManager.ts";
     
     //var sprayState = $state(spraySticker);
    // var selectedSticker = $state(currentSticker);
 
     let websiteElement: HTMLElement;
-    
+
+    $: onSponsors = $page.url.pathname.startsWith('/sponsors');
+
     const toggleSpray = (state: boolean) => {
         changeSprayState(state);
         //sprayState = state;
@@ -46,10 +49,15 @@
 
 <div id="screen" on:click={addSticker} bind:this={websiteElement} class={$spraySticker ? "interactive" : ""}></div>
 <div id="stickerToggle" class="xl:scale-100 md:scale-90 scale-75 xl:right-15 xl:top-15 md:right-15 md:top-15 right-1 top-8">
-    <div on:click={() => {toggleSpray(false)}} class={$spraySticker ? "" : "active"}>
+    <a href={onSponsors ? '/' : '/sponsors'} id="stickerToggleSponsors" class="font-handwriting {onSponsors ? 'active' : ''}">
+        <p class="font-handwriting text-black">
+            Sponsors
+        </p>
+    </a>
+    <div on:click={() => {toggleSpray(false)}} class={!$spraySticker && !onSponsors ? "active" : ""}>
         <img src="/assets/pointer.svg" style="width: 25px;"/>
     </div>
-    <div on:click={() => {toggleSpray(true)}} class={$spraySticker ? "active" : ""}>
+    <div on:click={() => {toggleSpray(true)}} class={$spraySticker && !onSponsors ? "active" : ""}>
         <img src="/assets/spraycan.svg" style="width: 15px;"/>
     </div>
 </div>
@@ -173,6 +181,32 @@
 
     #stickerSlot img{
         opacity: 0.5;
+    }
+
+    #stickerToggle #stickerToggleSponsors{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: auto;
+        min-width: 44px;
+        height: 44px;
+        padding: 0 12px;
+        color: #000;
+        font-family: "Figma Hand";
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: normal;
+        -webkit-text-stroke: 0.5px black;
+        flex-shrink: 0;
+        white-space: nowrap;
+        text-decoration: none;
+        border: black 2px solid;
+        border-radius: 5px;
+        outline: white 1px solid;
+        outline-offset: -1px;
+        background: #B5684E;
+        z-index: 11;
     }
 
     #stickerSlot.active img{
