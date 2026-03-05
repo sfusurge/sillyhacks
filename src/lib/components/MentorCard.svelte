@@ -25,7 +25,7 @@
 
         <div class="absolute left-0 right-0 flex justify-center" style="top: 85px; border-radius: 4px; border: 3px solid #FFF; background: #FFB96E; width: 203.407px; margin: 0 auto;">
             <a href="https://forms.gle/vWQkf1uiFdaqi5aK7" target="_blank" rel="noopener noreferrer"
-               class="border-[2px] border-solid border-[#000] bg-[#FFD60A] rounded-[4px] flex w-full p-[10px] justify-center items-center gap-[10px] cursor-pointer hover:opacity-90 transition-opacity"
+               class="border-[2px] border-solid border-[#000] bg-[#FFD60A] hover:bg-[#e4bf0a] rounded-[4px] flex w-full p-[10px] justify-center items-center gap-[10px] cursor-pointer hover:opacity-90 transition-opacity"
             >
                 <p class="font-handwriting text-[16px] text-text-dark leading-normal">
                     Mentor Application
@@ -35,7 +35,7 @@
 
         <div class="absolute left-0 right-0 flex justify-center" style="top: 145px; border-radius: 4px; border: 3px solid #FFF; background: #FFB96E; width: 203.407px; margin: 0 auto;">
             <a href="https://forms.gle/nznXy4dhnMnHNsuT6" target="_blank" rel="noopener noreferrer"
-               class="border-[2px] border-solid border-[#000] bg-[#FFD60A] rounded-[4px] flex w-full p-[10px] justify-center items-center gap-[10px] cursor-pointer hover:opacity-90 transition-opacity"
+               class="border-[2px] border-solid border-[#000] bg-[#FFD60A] hover:bg-[#e4bf0a] rounded-[4px] flex w-full p-[10px] justify-center items-center gap-[10px] cursor-pointer hover:opacity-90 transition-opacity"
             >
                 <p class="font-handwriting text-[16px] text-text-dark leading-normal">
                     Judging Application
