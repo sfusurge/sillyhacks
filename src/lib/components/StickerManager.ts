@@ -54,7 +54,7 @@ export const stickers = [
     }
 ];
 
-export const spraySticker = writable(true);
+export const spraySticker = writable(false);
 export const currentSticker = writable(0);
 
 export const changeSprayState = (state: boolean) => spraySticker.set(state);
