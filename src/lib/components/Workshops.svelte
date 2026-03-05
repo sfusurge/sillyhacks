@@ -33,7 +33,7 @@
             <div class="flex flex-col gap-1 text-[16px] leading-normal">
                 <div class="flex items-center justify-between w-full">
                     <p class="font-geist font-semibold text-black">
-                        Into to Git
+                        Intro to Git
                     </p>
                     <p class="font-geist font-medium text-pink-dark text-right">
                         10:30AM
@@ -41,7 +41,7 @@
                 </div>
                 <div class="flex items-center justify-between w-full">
                     <p class="font-geist font-semibold text-black">
-                        Into to Web Dev
+                        Intro to Web Dev
                     </p>
                     <p class="font-geist font-medium text-pink-dark text-right">
                         11:30AM
@@ -49,7 +49,7 @@
                 </div>
                 <div class="flex items-center justify-between w-full">
                     <p class="font-geist font-semibold text-black">
-                        Into to Figma
+                        Intro to Figma
                     </p>
                     <p class="font-geist font-medium text-pink-dark text-right">
                         2:00PM
