@@ -54,7 +54,7 @@
             Sponsors
         </p>
     </a>
-    <div on:click={() => {toggleSpray(false)}} class={!$spraySticker && !onSponsors ? "active" : ""}>
+    <div on:click={() => {toggleSpray(false)}} class={!$spraySticker ? "active" : ""}>
         <img src="/assets/pointer.svg" style="width: 25px;"/>
     </div>
     <div on:click={() => {toggleSpray(true)}} class={$spraySticker && !onSponsors ? "active" : ""}>
