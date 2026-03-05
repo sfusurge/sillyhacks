@@ -34,7 +34,7 @@
       </div>
     </div>
 
-    <div id="backNav" class="xl:scale-100 md:scale-90 scale-75 xl:left-15 xl:top-15 md:left-15 md:top-15 left-8 top-8">
+    <div id="backNav" class="xl:scale-100 md:scale-90 scale-75 xl:left-15 xl:top-15 md:left-15 md:top-15 left-8 top-8 z-100">
       <a href="/" style="height: fit-content;">
         <div>
           <img src="/assets/back arrow.svg" style="width: 25px;"/>
