@@ -63,7 +63,7 @@
 </div>
 {#if $spraySticker}
     <div id="stickerController">
-        <div id="stickerInstructions" class="z-11">
+        <div id="stickerInstructions">
             <p>Click Anywhere to Add Spray</p>
         </div>
         <div id="stickerBar">
