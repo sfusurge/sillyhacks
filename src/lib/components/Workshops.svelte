@@ -24,7 +24,7 @@
         </div>
         
         <div class="absolute left-[25px] top-[23px]" style="transform: rotate(0.72deg);">
-            <p class="font-steve text-[24px] text-cyan leading-normal">
+            <p class="font-steve text-[24px] text-cyan leading-normal" style="text-shadow: -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000, 1px 1px 0 #000;">
                 WORKSHOPS
             </p>
         </div>
