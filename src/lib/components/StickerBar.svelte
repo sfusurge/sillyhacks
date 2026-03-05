@@ -45,7 +45,7 @@
 </script>
 
 <div id="screen" on:click={addSticker} bind:this={websiteElement} class={$spraySticker ? "interactive" : ""}></div>
-<div id="stickerToggle" class="xl:scale-100 md:scale-90 scale-75 xl:right-15 xl:top-15 md:right-15 md:top-15 right-1 top-8">
+<div id="stickerToggle">
     <div on:click={() => {toggleSpray(false)}} class={$spraySticker ? "" : "active"}>
         <img src="/assets/pointer.svg" style="width: 25px;"/>
     </div>
@@ -139,9 +139,6 @@
     }
 
     #stickerToggle{
-        position: absolute;
-        
-        z-index: 99999;
         display: flex;
         align-items: center;
         justify-content: center;
@@ -151,14 +148,15 @@
         width: fit-content; 
         height: 60px;
 
+        position: fixed;
         top: 50px;
-        right: 100px;
+        right: 50px;
+        z-index: 9999;
         
         border-radius: 5px;
         border: #B5684E solid 1px;
 
         background: #8D5239; 
-        z-index: 12;
     }
 
     #stickerToggle div{
@@ -211,5 +209,18 @@
 
     .interactive{
         pointer-events: all !important;
+    }
+
+    @media (min-width: 1440px){
+        #stickerToggle{
+            right: calc(50px + (100% - 1440px) / 2);
+        }
+    }
+
+    @media (max-width: 600px){
+        #stickerToggle{
+            top: 100px;
+            right: 25px;
+        }
     }
 </style>
