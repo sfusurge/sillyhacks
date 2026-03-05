@@ -22,7 +22,8 @@
             </div>
         </div>
     </div>
-<Frame/>
+    <Frame/>
+    <StickerBar/>
     <div class="xl:hidden w-full max-w-6xl mt-4 md:mt-15 lg:mt-8 relative z-10 ml-2 md:ml-8 lg:mx-auto lg:px-12 mr-15 md:mr-0 lg:mr-auto -mb-45 md:mb-0 lg:mb-0 overflow-hidden">
         <div class="transform origin-top md:origin-center scale-[0.70] md:scale-[0.85] lg:scale-100 mt-46 md:mt-0 lg:mt-0">
             <div class="w-full max-w-6xl grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 md:min-h-[460px] gap-8 lg:gap-8 md:gap-x-12 pl-0 md:pl-6 lg:pl-0 lg:mb-8">
@@ -74,8 +75,6 @@
                 </div>
             </div>
         </div>
-
-        <StickerBar/>
 
     </div>
 
@@ -141,8 +140,6 @@
                 </div>
 
             </div>
-
-            <StickerBar/>
 
         </div>
     </div>

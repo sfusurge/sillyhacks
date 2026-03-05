@@ -62,23 +62,37 @@
     </div>
 </div>
 {#if $spraySticker}
-    <div id="stickerInstructions" class="z-11">
-        <p>Click Anywhere to Add Spray</p>
-    </div>
-    <div id="stickerBar">
-        {#each stickers as s, i}
-            <div id="stickerSlot" class={i == $currentSticker ? "active" : ""} on:click={() => {chooseSticker(i)}}>
-                <img src={i == $currentSticker ? s.animated : s.static} style={s.size ? `min-width: ${s.size}px;`: ""}/>
-            </div>
-        {/each}
+    <div id="stickerController">
+        <div id="stickerInstructions" class="z-11">
+            <p>Click Anywhere to Add Spray</p>
+        </div>
+        <div id="stickerBar">
+            {#each stickers as s, i}
+                <div id="stickerSlot" class={i == $currentSticker ? "active" : ""} on:click={() => {chooseSticker(i)}}>
+                    <img src={i == $currentSticker ? s.animated : s.static} style={s.size ? `min-width: ${s.size}px;`: ""}/>
+                </div>
+            {/each}
+        </div>
     </div>
 {/if}
 
 <style>
-    #stickerInstructions{
+    #stickerController{
         position: fixed;
-        left: auto;
-        bottom: 140px;
+        bottom: 20px;
+        height: fit-content;
+        width: 100%;
+
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        z-index: 100;
+        margin: 0;
+    }
+
+    #stickerInstructions{
+        position: static;
+        margin-bottom: 10px;
         z-index: 99999;
         width: fit-content;
         height: fit-content;
@@ -91,12 +105,12 @@
     }
 
     #stickerBar{
-        position:fixed; 
-        left: auto; 
-        bottom:50px; 
+        position:static; 
+        
         z-index: 99999;
         display:flex;
         width: auto;
+        max-width: 95vw;
         height: 75px; 
 
         background: #8B523C; 
@@ -105,15 +119,15 @@
         z-index: 12;
 
         overflow-x: auto;
-        overflow-y: hidden;
+        overflow-y: clip;
         -webkit-overflow-scrolling: touch;
-        flex-wrap: nowrap;
         gap: 14px;
         padding: 7px;
         touch-action: pan-x;
     }
 
     #stickerSlot{
+        flex: 0 0 auto;
         margin: 0px;
         width: 55px; 
         height: 55px; 
@@ -133,9 +147,6 @@
     }
 
     #stickerToggle{
-        position: absolute;
-        
-        z-index: 99999;
         display: flex;
         align-items: center;
         justify-content: center;
@@ -143,13 +154,17 @@
         padding: 0 8px;
 
         width: fit-content; 
-        height: 60px; 
+        height: 60px;
+
+        position: fixed;
+        top: 50px;
+        right: 50px;
+        z-index: 9999;
         
         border-radius: 5px;
         border: #B5684E solid 1px;
 
         background: #8D5239; 
-        z-index: 12;
     }
 
     #stickerToggle div{
@@ -228,5 +243,18 @@
 
     .interactive{
         pointer-events: all !important;
+    }
+
+    @media (min-width: 1440px){
+        #stickerToggle{
+            right: calc(50px + (100% - 1440px) / 2);
+        }
+    }
+
+    @media (max-width: 600px){
+        #stickerToggle{
+            top: 100px;
+            right: 25px;
+        }
     }
 </style>
