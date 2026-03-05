@@ -385,6 +385,7 @@
         height: 100%;
         position: relative;
         transform-style: preserve-3d;
+        -webkit-transform-style: preserve-3d;
         transition: transform 0.55s cubic-bezier(0.4, 0, 0.2, 1);
     }
 
@@ -402,9 +403,10 @@
         align-items: center;
         justify-content: center;
         text-align: center;
+        transform: translateZ(0);
     }
 
     .note-back {
-        transform: rotateX(180deg);
+        transform: rotateX(180deg) translateZ(0);
     }
 </style>
