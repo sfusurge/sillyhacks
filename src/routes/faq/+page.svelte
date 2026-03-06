@@ -28,7 +28,7 @@
     />
 
     <div
-        class="xl:hidden relative top-8 left-8 w-66 h-auto z-20 flex flex-col items-start"
+        class="xl:hidden relative top-8 left-8 w-66 h-auto z-20 flex flex-col items-start lg:scale-100 md:scale-90 scale-85"
     >
         <img src="/assets/sillyhacks_logo.webp" alt="SillyHacks logo" />
         <div class="flex flex-row gap-2">
@@ -79,7 +79,7 @@
 
     <div
         id="backNav"
-        class="xl:scale-100 md:scale-90 scale-75 xl:left-15 xl:top-15 md:left-15 md:top-15 left-8 top-8"
+        class="xl:scale-100 md:scale-90 scale-75 xl:left-15 xl:top-15 md:left-15 md:top-15 left-8 top-25"
     >
         <a href="/" style="height: fit-content;">
             <div>
