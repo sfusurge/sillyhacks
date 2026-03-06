@@ -251,11 +251,11 @@
 </script>
 
 <div
-    class="min-h-screen w-full flex items-center justify-center overflow-x-scroll overflow-y-hidden"
+    class="min-h-screen w-full flex items-center justify-center overflow-x-scroll overflow-y-auto md:items-center md:overflow-y-hidden md:overflow-x-auto"
 >
     <!-- Cork board -->
     <div
-        class="bg-[#c68642] relative flex-shrink-0 rounded-2xl w-[80vw] h-[60vh] rotate-[-2.63deg] overflow-x-hidden"
+        class="bg-[#c68642] relative flex-shrink-0 rounded-2xl w-[92vw] h-auto min-h-[90vh] md:w-[80vw] md:h-[60vh] rotate-[-2.63deg] rotate-0 origin-center transform-gpu overflow-x-hidden lg:scale-100 md:scale-90 scale-75 lg:mt-0 md:mt-0 mt-40"
         style="
             box-shadow:
                 0 8px 32px rgba(0,0,0,0.45),
@@ -264,6 +264,22 @@
                 inset 0 -2px 6px rgba(0,0,0,0.2);
         "
     >
+
+            <div
+               class="absolute flex items-center justify-center z-10 text-white font-black tracking-widest text-base px-2 py-4 rounded-l-sm w-[32px] h-[120px]"
+                style="
+                    right: 0.5rem;
+                    top: 50%;
+                    transform: translateY(-50%);
+                    writing-mode: vertical-lr;
+                    text-orientation: mixed;
+                    background: #2a8a3a;
+                    box-shadow: -2px 0 6px rgba(0,0,0,0.3);
+                "
+            >
+                FAQ SECTION
+            </div>
+
         <!-- Bottom-right protruding rectangle -->
         <div
             class="absolute z-[1] w-[92px] h-[280px] rounded-[12px] top-0 right-[-20px]"
@@ -300,7 +316,7 @@
 
         <!-- Inner surface: clipped to rounded corners -->
         <div
-            class="bg-[#a06830] absolute inset-0 rounded-2xl overflow-hidden z-[2]"
+            class="bg-[#a06830] absolute inset-0 rounded-2xl md:overflow-hidden overflow-y-auto z-[2]"
         >
             <!-- Texture overlay -->
             <div
@@ -315,134 +331,145 @@
             ></div>
 
             <!-- FAQ tab on right edge -->
-            <div
-                class="absolute flex items-center justify-center z-10 text-white font-black tracking-widest
-                text-base px-2 py-4 rounded-l-sm w-[32px] h-[166px]"
-                style="
-                    right: 0px;
-                    top: 20%;
-                    transform: translateY(-50%);
-                    writing-mode: vertical-lr;
-                    text-orientation: mixed;
-                    background: #2a8a3a;
-                    box-shadow: -2px 0 6px rgba(0,0,0,0.3);
-                "
-            >
-                FAQ SECTION
-            </div>
+            
 
             <!-- Notes -->
-            {#each notes as note (note.id)}
-                <!-- Flip container -->
-                <div
-                    class="note-flipper absolute z-[4] cursor-pointer hover:z-20
-                    hover:scale-125 transition-transform duration-200 ease-out
-                        {note.shape === 'circle' ? 'note-circle' : 'note-rect'}"
-                    style="
-                        top: {note.top};
-                        left: {note.left};
-                        width: {note.width};
-                        {note.shape === 'circle'
-                        ? `aspect-ratio: 1 / 1;`
-                        : `height: ${note.height};`}
-                        transform: rotate({note.rotation});
-                    "
-                    on:click={() => toggleFlip(note.id)}
-                    role="button"
-                    tabindex="0"
-                    on:keydown={(e) => e.key === 'Enter' && toggleFlip(note.id)}
-                >
+             <div class="hidden md:block">
+                {#each notes as note (note.id)}
+                    <!-- Flip container -->
                     <div
-                        class="note-inner {flipped[note.id]
-                            ? 'is-flipped'
-                            : ''}"
+                        class="note-flipper absolute z-[4] cursor-pointer hover:z-20
+                        hover:scale-125 transition-transform duration-200 ease-out
+                            {note.shape === 'circle' ? 'note-circle' : 'note-rect'}"
+                        style="
+                            top: {note.top};
+                            left: {note.left};
+                            width: {note.width};
+                            {note.shape === 'circle'
+                            ? `aspect-ratio: 1 / 1;`
+                            : `height: ${note.height};`}
+                            transform: rotate({note.rotation});
+                        "
+                        on:click={() => toggleFlip(note.id)}
+                        role="button"
+                        tabindex="0"
+                        on:keydown={(e) => e.key === 'Enter' && toggleFlip(note.id)}
                     >
-                        <!-- FRONT: question -->
                         <div
-                            class="note-front font-semibold {note.shape ===
-                            'circle'
-                                ? 'rounded-full'
-                                : 'rounded-[3px]'}"
-                            style="
-                                background: {note.bg};
-                                color: {note.textColor};
-                                font-size: 15px;
-                                line-height: 1.4;
-                                padding: {note.shape === 'circle'
-                                ? '22px'
-                                : '14px 16px'};
-                                box-shadow: 2px 4px 10px rgba(0,0,0,0.28), 0 1px 3px rgba(0,0,0,0.15);
-                            "
+                            class="note-inner {flipped[note.id]
+                                ? 'is-flipped'
+                                : ''}"
                         >
-                            <!-- Texture -->
+                            <!-- FRONT: question -->
                             <div
-                                class="absolute inset-0 pointer-events-none z-[1]
-                                    {note.shape === 'circle'
+                                class="note-front font-semibold {note.shape ===
+                                'circle'
                                     ? 'rounded-full'
                                     : 'rounded-[3px]'}"
                                 style="
-                                    background-image: url('/assets/sheet.webp');
-                                    background-size: cover;
-                                    background-repeat: repeat;
-                                    mix-blend-mode: multiply;
-                                    opacity: 0.6;
+                                    background: {note.bg};
+                                    color: {note.textColor};
+                                    font-size: 15px;
+                                    line-height: 1.4;
+                                    padding: {note.shape === 'circle'
+                                    ? '22px'
+                                    : '14px 16px'};
+                                    box-shadow: 2px 4px 10px rgba(0,0,0,0.28), 0 1px 3px rgba(0,0,0,0.15);
                                 "
-                            ></div>
+                            >
+                                <!-- Texture -->
+                                <div
+                                    class="absolute inset-0 pointer-events-none z-[1]
+                                        {note.shape === 'circle'
+                                        ? 'rounded-full'
+                                        : 'rounded-[3px]'}"
+                                    style="
+                                        background-image: url('/assets/sheet.webp');
+                                        background-size: cover;
+                                        background-repeat: repeat;
+                                        mix-blend-mode: multiply;
+                                        opacity: 0.6;
+                                    "
+                                ></div>
 
-                            <!-- Pins — each with its own x/y position -->
-                            {#each note.pins as pin}
-                                <img
-                                    src={pinSrc[pin.type]}
-                                    alt="{pin.type} pin"
-                                    class="absolute z-[5] {pin.size ||
-                                        pinSize[pin.type]}"
-                                    style="left: {pin.x}; top: {pin.y}; transform: translateX(-50%); rotate: {pin.rotate ||
-                                        '0deg'}; opacity: {pin.opacity ||
-                                        '0.9'};"
-                                />
-                            {/each}
+                                <!-- Pins — each with its own x/y position -->
+                                {#each note.pins as pin}
+                                    <img
+                                        src={pinSrc[pin.type]}
+                                        alt="{pin.type} pin"
+                                        class="absolute z-[5] {pin.size ||
+                                            pinSize[pin.type]}"
+                                        style="left: {pin.x}; top: {pin.y}; transform: translateX(-50%); rotate: {pin.rotate ||
+                                            '0deg'}; opacity: {pin.opacity ||
+                                            '0.9'};"
+                                    />
+                                {/each}
 
-                            <span class="relative z-[2]">{note.text}</span>
-                        </div>
+                                <span class="relative z-[2]">{note.text}</span>
+                            </div>
 
-                        <!-- BACK: answer — counter-rotated so text reads correctly after flip -->
-                        <div
-                            class="note-back {note.shape === 'circle'
-                                ? 'rounded-full'
-                                : 'rounded-[3px]'}"
-                            style="
-                                background: {note.bg};
-                                color: {note.textColor};
-                                font-size: 14px;
-                                font-weight: 600;
-                                line-height: 1.4;
-                                padding: {note.shape === 'circle'
-                                ? '22px'
-                                : '14px 16px'};
-                                box-shadow: 2px 4px 10px rgba(0,0,0,0.28), 0 1px 3px rgba(0,0,0,0.15);
-                                filter: brightness(0.92);
-                            "
-                        >
-                            <!-- Texture -->
+                            <!-- BACK: answer — counter-rotated so text reads correctly after flip -->
                             <div
-                                class="absolute inset-0 pointer-events-none z-[1]
-                                    {note.shape === 'circle'
+                                class="note-back {note.shape === 'circle'
                                     ? 'rounded-full'
                                     : 'rounded-[3px]'}"
                                 style="
-                                    background-image: url('/assets/sheet.webp');
-                                    background-size: cover;
-                                    background-repeat: repeat;
-                                    mix-blend-mode: multiply;
-                                    opacity: 0.6;
+                                    background: {note.bg};
+                                    color: {note.textColor};
+                                    font-size: 14px;
+                                    font-weight: 600;
+                                    line-height: 1.4;
+                                    padding: {note.shape === 'circle'
+                                    ? '22px'
+                                    : '14px 16px'};
+                                    box-shadow: 2px 4px 10px rgba(0,0,0,0.28), 0 1px 3px rgba(0,0,0,0.15);
+                                    filter: brightness(0.92);
                                 "
-                            ></div>
+                            >
+                                <!-- Texture -->
+                                <div
+                                    class="absolute inset-0 pointer-events-none z-[1]
+                                        {note.shape === 'circle'
+                                        ? 'rounded-full'
+                                        : 'rounded-[3px]'}"
+                                    style="
+                                        background-image: url('/assets/sheet.webp');
+                                        background-size: cover;
+                                        background-repeat: repeat;
+                                        mix-blend-mode: multiply;
+                                        opacity: 0.6;
+                                    "
+                                ></div>
 
-                            <span class="relative z-[2]">{note.answer}</span>
+                                <span class="relative z-[2]">{note.answer}</span>
+                            </div>
                         </div>
                     </div>
-                </div>
-            {/each}
+                {/each}
+            </div>
+
+            <div class="block md:hidden p-4 space-y-4">
+                {#each notes as note (note.id)}
+                    <div class=" scale-85 note-flipper relative z-10 cursor-pointer" on:click={() => toggleFlip(note.id)} role="button" tabindex="0" on:keydown={(e) => e.key === 'Enter' && toggleFlip(note.id)}>
+                        <div class="note-inner" class:is-flipped={flipped[note.id]}>
+                            <div class="note-front rounded-lg overflow-hidden" style="background: {note.bg}; color: {note.textColor}; padding: 14px; box-shadow: 2px 4px 10px rgba(0,0,0,0.18); min-height: 72px; display:flex; align-items:center; justify-content:center;">
+                                <div class="relative w-full">
+                                    <div class="absolute right-2 top-2 flex space-x-1">
+                                        {#each note.pins as pin}
+                                            <img src={pinSrc[pin.type]} alt="{pin.type} pin" class={pin.size || pinSize[pin.type]} style="transform: rotate({pin.rotate || '0deg'}); opacity: {pin.opacity || '0.9'};" />
+                                        {/each}
+                                       </div>
+                                    <div class="relative z-10 text-center">{note.text}</div>
+                                </div>
+                            </div>
+                            <div class="note-back rounded-lg" style="background: {note.bg}; color: {note.textColor}; padding: 14px; box-shadow: 2px 4px 10px rgba(0,0,0,0.18);">
+                                {note.answer}
+                            </div>
+                        </div>
+                    </div>
+                {/each}
+            </div>
+
         </div>
     </div>
 </div>

@@ -45,7 +45,7 @@
     /*width: 20vh;*/
 
     background: rgba(0, 0, 0, 0.4);
-    filter: blur(40px);
+    filter: blur(35px);
     transform-origin: top right;
     will-change: transform;
   }
@@ -58,7 +58,7 @@
     width: 240vh;
 
     background: rgba(0, 0, 0, 0.4);
-    filter: blur(40px);
+    filter: blur(35px);
     transform-origin: center;
     will-change: transform;
   }

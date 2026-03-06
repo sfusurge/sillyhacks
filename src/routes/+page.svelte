@@ -13,7 +13,7 @@
     <img src="/assets/ContactInfo.png" alt="Contact Info" class="fixed bottom-10 right-8 xl:w-[116px] xl:h-[62px] md:w-[116px] md:h-[62px] w-[93px] h-[50px] pointer-events-none select-none opacity-70" />
 
 
-    <div class="xl:hidden relative top-8 left-8 w-66 h-auto z-20 flex flex-col items-start">
+    <div class="xl:hidden relative top-8 left-8 w-66 h-auto z-20 flex flex-col items-start lg:scale-100 md:scale-90 scale-85">
         <img src="/assets/sillyhacks_logo.webp" alt="SillyHacks logo" />
         <div class="flex flex-row gap-2">
             <img src="/assets/surgelogo.svg" alt="SFU Surge logo" class="h-auto" />
