@@ -180,9 +180,17 @@
     };
 
     let flipped = {};
+    let scrollContainer;
 
     function toggleFlip(i) {
         flipped = { ...flipped, [i]: !flipped[i] };
+    }
+
+    function handleWheel(event) {
+        if (event.deltaY !== 0) {
+            scrollContainer.scrollLeft += event.deltaY;
+            event.preventDefault();
+        }
     }
 </script>
 
@@ -255,9 +263,11 @@
 
         <!-- Horizontal scroll strip -->
         <div
+            bind:this={scrollContainer}
             class="scroll-strip absolute inset-0 z-[2] flex items-center
                 justify-evenly overflow-x-auto overflow-y-hidden py-0 px-15 gap-48"
             style="scroll-snap-type: x mandatory;"
+            on:wheel={handleWheel}
         >
             {#each notes as note, i}
                 <div
@@ -369,11 +379,25 @@
 
 <style>
     .scroll-strip {
-        scrollbar-width: none;
-        -ms-overflow-style: none;
+        scrollbar-width: auto;
+        -ms-overflow-style: auto;
     }
     .scroll-strip::-webkit-scrollbar {
-        display: none;
+        display: block;
+        height: 12px;
+    }
+    .scroll-strip::-webkit-scrollbar-track {
+        background: rgba(0, 0, 0, 0.1);
+        border-radius: 6px;
+        margin: 0 20px;
+    }
+    .scroll-strip::-webkit-scrollbar-thumb {
+        background: #bfbfbf;
+        border-radius: 6px;
+        border: 2px solid #a06830;
+    }
+    .scroll-strip::-webkit-scrollbar-thumb:hover {
+        background: #bfbfbf;
     }
 
     .note-flipper {
