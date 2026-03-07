@@ -11,7 +11,6 @@
         if (!websiteElement || !StickerStates.sprayEnabled) return;
 
         const target = e.target as HTMLElement;
-        console.log(target.tagName);
         if (
             target.tagName == "A" ||
             target.tagName == "IMG" ||
