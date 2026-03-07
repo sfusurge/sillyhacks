@@ -287,13 +287,6 @@
         >
             <div
                 class="absolute inset-0 z-[1] pointer-events-none rounded-2xl"
-                style="
-                    background-image: url('/assets/texture_coarse.webp');
-                    background-size: cover;
-                    background-repeat: repeat;
-                    mix-blend-mode: multiply;
-                    opacity: 0.9;
-                    "
             ></div>
         </div>
 
@@ -304,13 +297,6 @@
         >
             <div
                 class="absolute inset-0 z-[1] pointer-events-none rounded-2xl"
-                style="
-                    background-image: url('/assets/texture_coarse.webp');
-                    background-size: cover;
-                    background-repeat: repeat;
-                    mix-blend-mode: multiply;
-                    opacity: 0.9;
-                "
             ></div>
         </div>
 
@@ -321,13 +307,6 @@
             <!-- Texture overlay -->
             <div
                 class="absolute inset-0 z-[1] pointer-events-none"
-                style="
-                    background-image: url('/assets/texture_coarse.webp');
-                    background-size: cover;
-                    background-repeat: repeat;
-                    mix-blend-mode: multiply;
-                    opacity: 0.9;
-                "
             ></div>
 
             <!-- FAQ tab on right edge -->
