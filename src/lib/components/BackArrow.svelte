@@ -2,9 +2,7 @@
 
 <div id="backNav">
   <a href="/" style="height: fit-content;">
-    <div>
       <img src="/assets/back arrow.svg" style="width: 1vw;" />
-    </div>
   </a>
 </div>
 
@@ -27,7 +25,7 @@
     background: #8d5239;
   }
 
-  #backNav div {
+  #backNav {
     width: 2.25vw;
     height: 2.25vw;
 
@@ -44,7 +42,7 @@
     background: #b5684e;
   }
 
-  #backNav div:hover {
+  #backNav:hover {
     background: #8d5239 !important;
   }
 </style>

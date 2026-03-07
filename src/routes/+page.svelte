@@ -5,158 +5,142 @@
     import DateCard from "$lib/components/DateCard.svelte";
     import CircleCard from "$lib/components/CircleCard.svelte";
     import MentorCard from "$lib/components/MentorCard.svelte";
-    import StickerBar from "$lib/components/StickerBar.svelte";
 </script>
 
-<div class="min-h-screen overflow-x-auto bg overflow-y-hidden xl:overflow-hidden bg-center bg-repeat relative xl:flex xl:flex-col xl:items-center" style="background-image: url('/assets/bg noise.jpg');">
-    <img src="/assets/DescriptionLeft.png" alt="Description left" class="fixed bottom-10 left-8 xl:w-[215px] xl:h-[45px] md:w-[215px] md:h-[45px] w-[172px] h-[36px] pointer-events-none select-none opacity-30" />
-    <img src="/assets/ContactInfo.png" alt="Contact Info" class="fixed bottom-10 right-8 xl:w-[116px] xl:h-[62px] md:w-[116px] md:h-[62px] w-[93px] h-[50px] pointer-events-none select-none opacity-70" />
-
-
-    <div class="xl:hidden relative top-8 left-8 w-66 h-auto z-20 flex flex-col items-start lg:scale-100 md:scale-90 scale-85">
-        <img src="/assets/sillyhacks_logo.webp" alt="SillyHacks logo" />
-        <div class="flex flex-row gap-2">
-            <img src="/assets/surgelogo.svg" alt="SFU Surge logo" class="h-auto" />
-            <div class="text-white text-sm font-normal font-geist text-nowrap">
-                SFU Surge
-            </div>
-        </div>
-    </div>
-    <Frame/>
-    <div class="xl:hidden w-full max-w-6xl mt-4 md:mt-15 lg:mt-8 relative z-10 ml-2 md:ml-8 lg:mx-auto lg:px-12 mr-15 md:mr-0 lg:mr-auto -mb-45 md:mb-0 lg:mb-0 overflow-hidden">
-        <div class="transform origin-top md:origin-center scale-[0.70] md:scale-[0.85] lg:scale-100 mt-46 md:mt-0 lg:mt-0">
-            <div class="w-full max-w-6xl grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 md:min-h-[460px] gap-8 lg:gap-8 md:gap-x-12 pl-0 md:pl-6 lg:pl-0 lg:mb-8">
-
-                <div class="w-full md:col-start-1 md:row-start-1 lg:col-auto lg:row-auto -mt-16 md:mt-0 lg:mt-0">
-                    <About />
-                </div>
-
-                <div class="w-full md:col-start-2 md:row-start-1 mt-36 lg:mt-0 md:mt-24 lg:col-auto lg:row-auto">
-                    <Workshops />
-                </div>
-
-                <div class="w-full md:col-start-1 md:row-start-2 lg:col-start-1 lg:row-start-2 mt-36 md:mt-4 lg:mt-4">
-                    <DateCard />
-                </div>
-
-                <div class="w-full md:col-start-1 md:row-start-3 lg:col-start-1 lg:row-start-3 mt-36 md:mt-4 lg:mt-4">
-                    <MentorCard />
-                </div>
-
-                <div class="w-full flex justify-center md:col-start-2 md:row-start-2 lg:col-start-2 lg:row-start-2 mt-24 md:mt-0 lg:mt-4">
-                    <div class="w-full max-w-[320px]">
-                        <CircleCard />
-                    </div>
-                </div>
-            </div>
+<div class="bg relative xl:flex xl:flex-col xl:items-center" style="">
+    <div class="hidden xl:block contentcanvas">
+        <div class="absolute z-10 About">
+            <About />
         </div>
 
-        <div class="absolute left-[1274px] top-[78px] w-[335px] h-[331px] mix-blend-color-dodge opacity-40 z-30 pointer-events-none">
-            <div class="w-full h-full flex items-center justify-center">
-                <div style="transform: rotate(-48.07deg);">
-                    <img src="/assets/stormyblush.webp" alt="" class="w-[210px] h-[262px] opacity-27 object-cover" />
-                </div>
-            </div>
+        <div class="absolute z-10 Workshops" style="">
+            <Workshops />
         </div>
 
-        <div class="absolute left-[1066px] top-[625px] w-[291px] h-[343px] mix-blend-color-dodge opacity-50 z-30 pointer-events-none">
-            <div class="w-full h-full flex items-center justify-center">
-                <div style="transform: rotate(8.64deg);">
-                    <img src="/assets/stormyweird.webp" alt="" class="w-[248px] h-[309px] opacity-50 object-cover" />
-                </div>
-            </div>
+        <div class="absolute z-10 DateCard" style="">
+            <DateCard />
         </div>
 
-        <div class="absolute left-[305px] top-[680px] w-[338px] h-[373px] mix-blend-color-dodge opacity-20 z-30 pointer-events-none">
-            <div class="w-full h-full flex items-center justify-center">
-                <div style="transform: rotate(20.85deg);">
-                    <img src="/assets/stormymog.webp" alt="" class="w-[245px] h-[306px] opacity-13 object-cover" />
-                </div>
-            </div>
+        <div class="absolute z-10 CircleCard" style="">
+            <CircleCard />
         </div>
 
-        <StickerBar/>
-
-    </div>
-
-    <div class="hidden xl:block content-canvas">
-        <div class="absolute top-6 left-8 w-60 h-auto z-20 flex flex-col items-start">
-            <img src="/assets/sillyhacks_logo.webp" alt="SillyHacks logo" />
-            <div class="flex flex-row gap-2">
-                <img src="/assets/surgelogo.svg" alt="SFU Surge logo" class="h-auto" />
-                <div class="text-white text-sm font-normal font-geist">
-                    SFU Surge
-                </div>
-            </div>
-        </div>
-
-        <div class="relative w-full h-screen flex items-center justify-center">
-
-            <div class="relative w-[1400px] h-[600px]" style="margin-top: -160px;">
-
-                <div class="absolute left-[1274px] w-[335px] h-[331px] mix-blend-color-dodge pointer-events-none opacity-40 z-0">
-                    <div class="w-full h-full flex items-center justify-center">
-                        <div style="transform: rotate(-48.07deg);">
-                            <img src="/assets/stormyblush.webp" alt="" class="w-[210px] h-[262px] opacity-27 object-cover" />
-                        </div>
-                    </div>
-                </div>
-
-                <div class="absolute z-10" style="left: 113px; top: 150px;">
-                    <About />
-                </div>
-
-                <div class="absolute z-10" style="left: 593px; top: 110px;">
-                    <Workshops />
-                </div>
-
-                <div class="absolute z-10" style="left: 636px; top: 415px;">
-                    <DateCard />
-                </div>
-
-                <div class="absolute z-10" style="left: 1066px; top: 340px;">
-                    <CircleCard />
-                </div>
-
-                <div class="absolute z-10" style="left: 1066px; top: 120px;">
-                    <MentorCard />
-                </div>
-
-
-
-                <div class="absolute left-[1066px] top-[455px] w-[291px] h-[343px] mix-blend-color-dodge pointer-events-none opacity-50 z-0">
-                    <div class="w-full h-full flex items-center justify-center">
-                        <div style="transform: rotate(8.64deg);">
-                            <img src="/assets/stormyweird.webp" alt="" class="w-[248px] h-[309px] opacity-50 object-cover" />
-                        </div>
-                    </div>
-                </div>
-
-                <div class="absolute left-[305px] top-[460px] w-[338px] h-[373px] mix-blend-color-dodge pointer-events-none opacity-20 z-0">
-                    <div class="w-full h-full flex items-center justify-center">
-                        <div style="transform: rotate(20.85deg);">
-                            <img src="/assets/stormymog.webp" alt="" class="w-[245px] h-[306px] opacity-13 object-cover" />
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-
-            <StickerBar/>
-
+        <div class="absolute z-10 MentorCard" style="">
+            <MentorCard />
         </div>
     </div>
 </div>
 
 <style>
-    .content-canvas {
+    .contentcanvas {
         position: relative;
-        width: 1400px;
-        min-height: 100vh;
+        width: 100%;
+        max-width: 100%;
+
+        margin: auto;
         flex-shrink: 0;
+        min-height: 800px;
+
+        display: flex;
+        align-items: center;
+        overflow: hidden;
     }
 
-    .bg{
-        background-size: 50px;
+    @media (max-width: 400px) {
+        .About {
+            scale: 0.8;
+        }
+    }
+
+    @media (max-width: 475px) {
+        .About {
+            scale: 0.85;
+        }
+
+        .Workshops {
+            scale: 0.85;
+        }
+
+        .DateCard {
+            scale: 0.85;
+        }
+    }
+
+    @media (max-width: 850px) {
+        .contentcanvas {
+            display: flex;
+            flex-direction: column;
+            height: fit-content;
+            gap: 2.5rem;
+
+            padding-top: 5rem;
+            padding-bottom: 10rem;
+        }
+
+        .contentcanvas > * {
+            display: block;
+            position: static;
+        }
+    }
+
+    @media (min-width: 850px) {
+        .contentcanvas {
+            max-width: 850px;
+            height: 950px;
+        }
+
+        .About {
+            top: 75px;
+            left: 60px;
+        }
+
+        .Workshops {
+            left: 425px;
+            top: 50px;
+        }
+
+        .DateCard {
+            left: 425px;
+            top: 415px;
+        }
+
+        .CircleCard {
+            left: 55px;
+            top: 540px;
+        }
+
+        .MentorCard {
+            left: 450px;
+            top: 670px;
+        }
+    }
+
+    @media (min-width: 1300px) {
+        .contentcanvas {
+            max-width: 1400px;
+        }
+        .About {
+            left: 113px;
+        }
+
+        .Workshops {
+            left: 525px;
+            top: 50px;
+        }
+
+        .DateCard {
+            left: 550px;
+            top: 415px;
+        }
+
+        .CircleCard {
+            left: 925px;
+            top: 340px;
+        }
+
+        .MentorCard {
+            left: 980px;
+            top: 120px;
+        }
     }
 </style>

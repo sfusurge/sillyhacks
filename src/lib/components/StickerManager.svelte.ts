@@ -1,5 +1,3 @@
-import { writable } from "svelte/store";
-
 
 export const stickers = [
     {
@@ -54,8 +52,8 @@ export const stickers = [
     }
 ];
 
-export const spraySticker = writable(false);
-export const currentSticker = writable(0);
 
-export const changeSprayState = (state: boolean) => spraySticker.set(state);
-export const setSticker = (i: number) => currentSticker.set(i);
+export const StickerStates = $state({
+    sprayEnabled: false,
+    currentSticker: 0
+})
