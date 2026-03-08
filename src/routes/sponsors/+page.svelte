@@ -14,12 +14,8 @@
     class="relative xl:flex xl:flex-col xl:items-center"
     style="margin-top: 2rem; margin-bottom: 2rem;"
 >
-    <div
-        class="xl:hidden w-full relative z-10 ml-2 flex items-center"
-    >
-        <div
-            class="transform origin-top md:origin-center w-full"
-        >
+    <div class="xl:hidden w-full relative z-10 ml-2 flex items-center">
+        <div class="transform origin-top md:origin-center w-full">
             <div class="relative w-full max-w-5xl mx-auto px-4 sm:px-8 pt-12 pb-12 z-10">
                 <div class="w-full text-center absolute top-0 left-0">
                     <span
@@ -93,7 +89,7 @@
     }
 
     a {
-        background-image: url("assets/sponsors/background.png");
+        background-image: url("/assets/sponsors/background.png");
         background-size: 100% 100%;
 
         display: flex;
