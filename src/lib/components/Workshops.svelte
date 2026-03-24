@@ -30,7 +30,7 @@
         </div>
         
         <div class="absolute left-[26px] top-[59px] w-[250px]" style="transform: rotate(0.25deg);">
-            <div class="flex flex-col gap-1 text-[16px] leading-normal">
+            <div class="flex flex-col gap-1 text-[15px] leading-normal">
                 <div class="flex items-center justify-between w-full">
                     <p class="font-geist font-semibold text-black">
                         Intro to Git
@@ -55,17 +55,17 @@
                         2:00PM
                     </p>
                 </div>
+<!--                <div class="flex items-center justify-between w-full">-->
+<!--                    <p class="font-geist font-semibold text-black">-->
+<!--                        Intro to PM-->
+<!--                    </p>-->
+<!--                    <p class="font-geist font-medium text-pink-dark text-right">-->
+<!--                        3:00PM-->
+<!--                    </p>-->
+<!--                </div>-->
                 <div class="flex items-center justify-between w-full">
                     <p class="font-geist font-semibold text-black">
-                        Intro to PM
-                    </p>
-                    <p class="font-geist font-medium text-pink-dark text-right">
-                        3:00PM
-                    </p>
-                </div>
-                <div class="flex items-center justify-between w-full">
-                    <p class="font-geist font-semibold text-black">
-                        Intro to Pitching
+                        Intro to Resume Building
                     </p>
                     <p class="font-geist font-medium text-pink-dark text-right">
                         4:00PM
