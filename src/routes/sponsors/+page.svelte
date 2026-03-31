@@ -7,6 +7,9 @@
         { name: "MLH", logo: "/assets/sponsors/mlh-logo.png", url: "https://mlh.io" },
         { name: "Tacofino", logo: "/assets/sponsors/tacofino.svg", url: "https://tacofino.com" },
         { name: "Indomie", logo: "/assets/sponsors/indomie.png", url: "https://indomie.com" },
+        { name: "CSSS", logo: "/assets/sponsors/csss.svg", url: "https://sfucsss.org/" },
+        { name: "SSSS", logo: "/assets/sponsors/SSSS_Logo.png", url: "https://sfussss.org/" },
+        { name: "IATSU", logo: "/assets/sponsors/IATSU_logo.png", url: "https://www.instagram.com/iatsuu/" },
     ];
 </script>
 
@@ -103,6 +106,5 @@
         margin: 2rem;
         max-height: 50%;
         width: auto;
-        min-height: 100px;
     }
 </style>
