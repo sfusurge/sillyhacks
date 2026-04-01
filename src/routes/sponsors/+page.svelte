@@ -10,6 +10,8 @@
         { name: "CSSS", logo: "/assets/sponsors/csss.svg", url: "https://sfucsss.org/" },
         { name: "SSSS", logo: "/assets/sponsors/SSSS_Logo.png", url: "https://sfussss.org/" },
         { name: "IATSU", logo: "/assets/sponsors/IATSU_logo.png", url: "https://www.instagram.com/iatsuu/" },
+        { name: "RedBull", logo: "/assets/sponsors/redbull-basement-logo.png", url: "https://www.redbull.com/ca-en/event-series/basement" },
+
     ];
 </script>
 
