@@ -1,0 +1,17 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "sillyhacks",
+  "compatibility_date": "2026-10-29",
+  "assets": {
+    "directory": "./build",
+    "not_found_handling": "single-page-application"
+  },
+  "workers_dev": true,
+  "routes": [
+    { "pattern": "sillyhacks.sfusurge.com", "custom_domain": true },
+    { "pattern": "2026.sillyhacks.sfusurge.com", "custom_domain": true }
+  ],
+  "observability": {
+    "enabled": true
+  }
+}
